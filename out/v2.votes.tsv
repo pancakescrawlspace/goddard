@@ -1,0 +1,109 @@
+scan	line	ocr	now	why	readings
+16	0	»		stray mark	
+17	0	~		stray mark	
+23	0	rtogr,near	rtogr, near	run together	
+24	0	$.	S.	symbol	
+32	24	arestill	are still	majority	eng:are still ia:are still
+38	0	d	à	à read as d	
+51	0	Acuiia.	Acuña.	ñ read as ii	
+55	23	Was	was	punct	eng:was ia:was
+57	0	I5109.	15109.	figures	
+58	0	|		stray mark	
+66	0	Borgoiia,	Borgoña,	ñ read as ii	
+75	0	Acuiia,	Acuña,	ñ read as ii	
+96	0	i118	1118	figures	
+117	0	Cardeiia.	Cardeña.	ñ read as ii	
+137	0	Brou,butthenotesof	Brou, butthenotesof	run together	
+137	0	Commentary®	Commentary	symbol	
+163	0	gr5,	915,	figures	
+163	0	Peiialva,	Peñalva,	ñ read as ii	
+176	0	~		stray mark	
+187	0	~The	The	symbol	
+206	0	1’Espagne.	l’Espagne.	symbol	
+210	0	»		stray mark	
+217	0	»J«	J	symbol	
+226	0	1X	IX	roman numeral	
+232	0	1s	is	is read as 1s	
+245	0	ro67.	1067.	figures	
+248	18	areformed.	are formed.	majority	eng:are formed. ia:are formed.
+248	20	exceptfrom	except from	majority	eng:except from ia:except from
+249	0	>ancha	ancha	symbol	
+250	15	lsidore	Isidore	unknown->known	eng:Isidore ia:Isidore
+257	0	Muiioz,	Muñoz,	ñ read as ii	
+264	0	d’ Espagne,	d’Espagne,	apostrophe	
+275	0	1s	is	is read as 1s	
+294	0	Peiia,	Peña,	ñ read as ii	
+298	0	sotileza,so	sotileza, so	run together	
+300	0	%		stray mark	
+302	1	Seville;%	Seville;	unknown->known	eng:Seville; ia:Seville;28
+309	0	Aribau:7	Aribau:^7	note number glued	
+315	0	Celladilla,a	Celladilla, a	run together	
+352	0	Acuiia	Acuña	ñ read as ii	
+355	0	Estuiiiga	Estuñiga	ñ read as ii	
+363	0	d	à	à read as d	
+364	0	|		stray mark	
+368	12	ulgibista	algibista	majority	eng:algibista ia:algibista
+369	21	hada	had a	majority	eng:had a ia:had a
+375	13	abont	about	unknown->known	eng:about ia:about
+395	0	|		stray mark	
+396	9	sanciorum	sanctorum	unknown->known	eng:sanctorum ia:sanctorum
+397	0	t>	t	symbol	
+401	21	ofacollegiate.	of a collegiate.	majority	eng:of a collegiate. ia:of a collegiate.
+402	23	Qut	Out	unknown->known	eng:Out ia:Out
+412	10	atoot	afoot	unknown->known	eng:afoot ia:afoot
+421	20	/imosna,	limosna,	majority	eng:limosna, ia:limosna,
+422	0	Milagro,amiracle	Milagro, amiracle	run together	
+437	0	|		stray mark	
+441	4	g19	919	unknown->known	eng:919 ia:919
+450	19	discreditofa	discredit of a	majority	eng:discredit of a ia:discredit of a
+451	0	Mondoiiedo.	Mondoñedo.	ñ read as ii	
+458	19	grifins	griffins	unknown->known	eng:griffins ia:griffins
+463	0	1s	is	is read as 1s	
+468	22	briefiy,	briefly,	unknown->known	eng:briefly, ia:briefly,
+474	6	stifly	stiffly	unknown->known	eng:stiffly ia:stiffly
+486	0	wasFrench.	was French.	run together	
+486	0	walls,outside	walls, outside	run together	
+492	4	peddier,	peddler,	unknown->known	eng:peddler, ia:peddler,
+492	10	far.	far,	punct	eng:far, ia:far,
+502	20	ltis	It is	majority	eng:It is ia:It is
+504	17	baysof	bays of	majority	eng:bays of ia:bays of
+512	0	|		stray mark	
+524	0	1b.,	16.,	figures	
+524	0	oN	on	capital in a word	
+524	0	1s	is	is read as 1s	
+525	0	X11,	XII,	roman numeral	
+526	8	ctt.,	cit.,	rare->common	eng:cit., ia:cit.,
+527	0	V1,	VI,	roman numeral	
+528	0	XITIme	XI TIme	run together	
+529	0	1V,	IV,	roman numeral	
+530	0	1X,	IX,	roman numeral	
+532	18	XTX,	XIX,	unknown->known	eng:XIX, ia:XIX,
+532	0	Spain,in	Spain, in	run together	
+533	0	5s	55	figures	
+533	0	1i,	11,	figures	
+533	0	Espaiia	España	ñ read as ii	
+533	0	*		stray mark	
+533	0	1bid.,	ibid.,	symbol	
+534	13	TX,	IX,	rare->common	eng:IX, ia:IX,
+534	34	Tllustratae,	Illustratae,	unknown->known	eng:Illustratae, ia:Illustratae,
+534	0	1bid.,	ibid.,	symbol	
+535	0	|		stray mark	
+535	0	1X,	IX,	roman numeral	
+535	0	_		stray mark	
+536	12	xiv—xxvi.	xiv-xxvi.	majority	eng:xiv-xxvi. ia:xiv-xxvi.
+536	24	TV,	IV,	rare->common	eng:IV, ia:IV,
+536	0	1X,	IX,	roman numeral	
+536	0	«bid.,	bid.,	symbol	
+536	0	1bd.,	ibid.,	symbol	
+536	0	l’ Espagne,	l’Espagne,	apostrophe	
+537	0	|		stray mark	
+538	5	XXXVi,	xxxvi,	punct	eng:xxxvi, ia:xxxvi,
+538	0	$.	S.	symbol	
+539	29	87..	87.	punct	eng:87. ia:87.
+539	0	p.376.	p. 376.	run together	
+539	0	|		stray mark	
+541	27	45-	45.	punct	eng:45. ia:45.
+541	32	A	a	punct	eng:a ia:a
+542	12	XL.,	XL,	punct	eng:XL, ia:XL,
+542	0	i228,	1228,	figures	
+544	0	»		stray mark	

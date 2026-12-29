@@ -1,0 +1,298 @@
+{
+ "_comment": "Per volume. pages: the scan pages typeset, in order ('blank': an empty page; 'a-b': a range); special: pages set by hand in sj-style.typ instead of from the OCR; images: pictures cut from the scans for them [scan, box in pixels]; plates: per plate page the caption as printed (lines; _italics_; a line starting with '<' is set small, flush with the picture's left edge; a tab separates a key's number from its text), rot: the caption runs up the right side (sideways plates), box: the picture, where the automatic crop is wrong; the frontispiece's caption is printed on its tissue guard, which is left out; chapters: [folio where a chapter begins, its book and number as the notes head it], from the contents: note numbering starts again at each, and the references are checked against the notes. The photogravures carry their captions on their tissue guards too; these are set under the plates as well.",
+ "v1": {
+  "pages": ["blank", 2, 3, 4, 7, 8, 9, 10, "13-499"],
+  "figures": {"441": [163, 692, 1072, 1816]},
+  "special": {
+   "2": "endpaper-left",
+   "3": "endpaper-right",
+   "7": "series",
+   "13": "title",
+   "14": "copyright"
+  },
+  "images": {
+   "seal-large": [2, [435, 810, 1039, 1613]],
+   "building": [3, [430, 720, 1197, 1780]],
+   "seal": [13, [569, 1338, 829, 1685]],
+   "imprint": [14, [493, 2097, 1142, 2131]]
+  },
+  "plates": {
+   "10": {
+    "box": [265, 337, 1249, 1983],
+    "caption": [
+     "_SANTIAGO MAYOR_",
+     "(From a Compostellan _Azabache_ in the",
+     "Hispanic Society of America)"
+    ]
+   },
+   "79": {
+    "box": [142, 351, 1109, 1984],
+    "rot": true,
+    "caption": [
+     "S. James: From Berruguete’s Tomb of Cardinal Tavera"
+    ]
+   },
+   "153": {
+    "caption": [
+     "The Soul as Pilgrim",
+     "_(From a Miniature of the Fifteenth Century)_"
+    ]
+   },
+   "169": {
+    "caption": [
+     "Crest of the Pyrenees"
+    ]
+   },
+   "179": {
+    "caption": [
+     "A Pyrenean Village"
+    ]
+   },
+   "209": {
+    "caption": [
+     "S. James and Pilgrim, from S. Cernín, Pamplona"
+    ]
+   },
+   "263": {
+    "caption": [
+     "Eunate"
+    ]
+   },
+   "321": {
+    "caption": [
+     "The Queen’s Bridge"
+    ]
+   },
+   "347": {
+    "caption": [
+     "El Sepulcro"
+    ]
+   },
+   "363": {
+    "caption": [
+     "The Thursday Market in Estella"
+    ]
+   },
+   "385": {
+    "caption": [
+     "Capital at Estella"
+    ]
+   },
+   "445": {
+    "caption": [
+     "A Mountain Town"
+    ]
+   }
+  },
+  "chapters": [
+   [3, "ONE I"],
+   [26, "ONE II"],
+   [41, "ONE III"],
+   [64, "ONE IV"],
+   [93, "ONE V"],
+   [137, "TWO I"],
+   [152, "TWO II"],
+   [202, "TWO III"],
+   [253, "TWO IV"],
+   [286, "TWO V"],
+   [324, "TWO VI"],
+   [366, "TWO VII"],
+   [406, "TWO VIII"]
+  ]
+ },
+ "v2": {
+  "pages": ["blank", 2, 3, 4, 7, 8, 9, 10, "13-544"],
+  "blank": [382],
+  "special": {
+   "2": "endpaper-left",
+   "3": "endpaper-right",
+   "7": "series",
+   "13": "title",
+   "14": "copyright"
+  },
+  "images": {
+   "seal-large": [2, [473, 808, 1070, 1607]],
+   "building": [3, [365, 660, 1140, 1731]],
+   "seal": [13, [558, 1298, 823, 1650]],
+   "imprint": [14, [465, 2047, 1112, 2089]]
+  },
+  "plates": {
+   "10": {
+    "caption": [
+     "SAINT JAMES",
+     "(From the Painting by _El Greco_ in the",
+     "Hispanic Society of America)"
+    ]
+   },
+   "63": {
+    "rot": true,
+    "caption": [
+     "Bridge over the Porma"
+    ]
+   },
+   "135": {
+    "caption": [
+     "Benevívere"
+    ]
+   },
+   "179": {
+    "caption": [
+     "A Pilgrim in Black Letter"
+    ]
+   },
+   "229": {
+    "caption": [
+     "The Church at Orbigo"
+    ]
+   },
+   "261": {
+    "rot": true,
+    "caption": [
+     "A Little Town in Leon"
+    ]
+   },
+   "311": {
+    "caption": [
+     "The Pass of Rabanal"
+    ]
+   },
+   "353": {
+    "rot": true,
+    "caption": [
+     "The Bridge at Orbigo"
+    ]
+   },
+   "383": {
+    "caption": [
+     "The Mountains of the Vierzo"
+    ]
+   },
+   "429": {
+    "rot": true,
+    "caption": [
+     "Vega de Valcarcel"
+    ]
+   },
+   "475": {
+    "caption": [
+     "<_Courtesy of Boston Museum_",
+     "A Pilgrim in Jet"
+    ]
+   },
+   "513": {
+    "caption": [
+     "A Pilgrim in Santiago"
+    ]
+   }
+  },
+  "chapters": [
+   [3, "TWO IX"],
+   [71, "TWO X"],
+   [118, "TWO XI"],
+   [175, "TWO XII"],
+   [278, "TWO XIII"],
+   [317, "TWO XIV"],
+   [349, "TWO XV"],
+   [381, "TWO XVI"]
+  ]
+ },
+ "v3": {
+  "pages": ["blank", 2, 3, 4, 7, 8, 9, 10, "13-738"],
+  "special": {
+   "2": "endpaper-left",
+   "3": "endpaper-right",
+   "7": "series",
+   "13": "title",
+   "14": "copyright"
+  },
+  "images": {
+   "seal-large": [2, [453, 791, 1058, 1594]],
+   "building": [3, [401, 679, 1172, 1746]],
+   "seal": [13, [601, 1357, 862, 1707]],
+   "imprint": [14, [493, 2044, 1142, 2079]]
+  },
+  "plates": {
+   "10": {
+    "caption": [
+     "_SANTIAGO MATAMOROS_",
+     "(From an Illuminated MS. in the Hispanic",
+     "Society of America)"
+    ]
+   },
+   "33": {
+    "caption": [
+     "The North Aisle and Ambulatory, Santiago",
+     "Cathedral"
+    ]
+   },
+   "77": {
+    "caption": [
+     "The Fountain at Santiago"
+    ]
+   },
+   "101": {
+    "caption": [
+     "Blue Hydrangeas"
+    ]
+   },
+   "133": {
+    "caption": [
+     "A Beggar by the _Puerta Santa_"
+    ]
+   },
+   "169": {
+    "caption": [
+     "_Puerta de Las Platerías_"
+    ]
+   },
+   "229": {
+    "caption": [
+     "<From _Cathedrals in Spain._ The Century Co.",
+     "The Great Stair at Le Puy"
+    ]
+   },
+   "289": {
+    "caption": [
+     "Master Matthew’s Porch"
+    ]
+   },
+   "333": {
+    "caption": [
+     "Christ as Pilgrim—From Silos"
+    ]
+   },
+   "383": {
+    "box": [193, 177, 1271, 1890],
+    "caption": [
+     "1 and 2.\tThe Bull and the Ploughman:  From Saragossa.",
+     "3.\tThe Iberian Horseman:  From Jelsa.",
+     "4.\tIsis’s Bull:  From “Las dos Hermanas.”",
+     "5 and 6.\tCoins of Heliopolis showing the Stair and the Cypress."
+    ]
+   },
+   "427": {
+    "caption": [
+     "Pilgrims’ Cross at Mellíd"
+    ]
+   },
+   "467": {
+    "rot": true,
+    "caption": [
+     "Finisterre in the Mist"
+    ]
+   }
+  },
+  "chapters": [
+   [3, "THREE I"],
+   [34, "THREE II"],
+   [88, "THREE III"],
+   [139, "THREE IV"],
+   [202, "THREE V"],
+   [221, "THREE VI"],
+   [278, "THREE VII"],
+   [378, "FOUR I"],
+   [417, "FOUR II"],
+   [428, "FOUR III"]
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "_comment": "Pages whose layout the automatic analysis gets wrong: VOL -> scan -> layout fields that replace the analysis.",
+ "v1": {
+  "79": {
+   "kind": "plate",
+   "plate_box": [
+    100,
+    60,
+    1380,
+    2340
+   ]
+  }
+ },
+ "v2": {
+  "381": {
+   "kind": "blank"
+  },
+  "54": {
+   "side": "left",
+   "col": 471,
+   "left": 255
+  },
+  "86": {
+   "side": "left",
+   "col": 472
+  },
+  "88": {
+   "side": "left",
+   "col": 441
+  },
+  "156": {
+   "side": "left",
+   "col": 442
+  },
+  "172": {
+   "side": "left",
+   "col": 427
+  },
+  "294": {
+   "side": "left",
+   "col": 444
+  },
+  "485": {
+   "side": "right",
+   "col": 1100,
+   "right": 1320
+  },
+  "499": {
+   "side": "right",
+   "col": 1106,
+   "right": 1325
+  },
+  "533": {
+   "side": "right",
+   "col": 1142,
+   "right": 1360
+  }
+ },
+ "index_from": {
+  "v3": 692,
+  "v3b": 692
+ },
+ "v3": {
+  "566": {
+   "side": "left"
+  },
+  "593": {
+   "side": "right"
+  },
+  "672": {
+   "side": "left"
+  },
+  "680": {
+   "side": "left"
+  }
+ }
+}

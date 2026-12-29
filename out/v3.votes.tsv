@@ -1,0 +1,505 @@
+scan	line	ocr	now	why	readings
+15	16	..	.	punct	eng:. ia:;^" B:. Beng:.
+16	20	Pllar	Pillar	unknown->known	eng:Pllar ia:Pillar B:Pillar Beng:Pillar Bia:Pillar
+16	0	»		stray mark	
+17	0	|		stray mark	
+19	0	«		stray mark	
+19	0	»		stray mark	
+22	6	lapidt	lapidi	majority	eng:laprdi ia:lapidi B:lapidi Beng:lapidi Bia:lapidi
+22	7	pidrs	pidis	majority	eng:pidis ia:pidis B:pidis Beng:pidis Bia:pidis
+22	7	sicul	sicut	unknown->known	eng:sicut ia:sicut B:sicut Beng:sicut Bia:sicut
+23	19	sruck	struck	unknown->known	eng:sruck ia:struck B:struck Beng:struck
+27	0	|		stray mark	
+29	5	out.”	out.	punct	eng:out.” ia:out. B:out. Beng:out. Bia:out.
+31	21	.and	and	unknown->known	eng:.and ia:.and B:and Beng:and Bia:and
+40	18	veilous	vellous	majority	eng:veilous ia:vellous B:vellous Beng:vellous Bia:vellous
+40	18	where;	where,	punct	eng:where; ia:where, B:where, Beng:where, Bia:where,
+60	12	“Sother,	‘‘Sother,	punct	eng:‘‘Sother, ia:"Sother, B:‘‘Sother, Beng:‘‘Sother, Bia:"Sother,
+63	20	Edrisi;	Edrisi,	punct	eng:Edrisi, ia:Edrisi, B:Edrisi, Beng:Edrisi,
+63	0	|		stray mark	
+63	0	city.®	city.	symbol	
+64	24	brado,	brado.	punct	eng:brado, ia:brado, B:brado. Beng:brado. Bia:brado.
+67	20	.that	that	unknown->known	eng:.that ia:. that B:that Beng:that Bia:that
+71	3	BASILIKAM,	BASILIKAM.	punct	eng:BASILIKAM. ia:BAS1LIKAM. B:BASILIKAM. Beng:BASILIKAM.
+71	3	CONSTRVXIT,	CONSTRVXIT.	punct	eng:CONSTRVXIT. ia:CONS TRVXIT. B:CONSTRVXIT. Beng:CONSTRVXIT.
+71	4	EST,	EST.	punct	eng:EST. ia:EST. B:EST. Beng:EST.
+71	9	IN,	IN.	punct	eng:IN, ia:IN. B:IN. Beng:IN.
+72	13	Chap:	Chap-	punct	eng:Chap: ia:Chap- B:Chap- Beng:Chap- Bia:Chap-
+72	14	foi	for	unknown->known	eng:fo ia:for B:for Beng:for Bia:for
+72	15	Churc!	Church	unknown->known	eng:Churct ia:Church B:Church Beng:Church Bia:Church
+72	22	busines:	business	rare->common	eng:busines: ia:business B:business Beng:business Bia:business
+72	24	till	till,	punct	eng:till ia:till B:till, Beng:till, Bia:till,
+72	25	ser	ser-	punct	eng:ser ia:ser- B:ser- Beng:ser- Bia:ser-
+80	23	“perlados,”	‘‘perlados,”	punct	eng:‘‘perlados,” ia:"perlados," B:‘‘perlados,” Beng:‘‘perlados,” Bia:"perlados,"
+90	5	[somewhat	[somewhat,	punct	eng:[somewhat ia:[somewhat, B:[somewhat, Beng:[somewhat, Bia:[somewhat,
+92	12	Ixxzvili.vo:	Ixxxviii.vo:	majority	eng:Ixxzvili.vo: ia:Ixxxviii.vo: B:Ixxxviii.vo: Beng:Ixxxviii.vo:
+97	0	number.54	number.^54	note number glued	
+97	0	Life,55	Life,^55	note number glued	
+106	0	©		stray mark	
+112	15	~eckoned	-eckoned	majority	eng:~eckoned ia:-eckoned B:-eckoned Beng:-eckoned Bia:-eckoned
+117	0	Mondoiiedo,	Mondoñedo,	ñ read as ii	
+123	0	r1r2.	1112.	figures	
+127	15	“Renovant	‘‘Renovant	punct	eng:‘‘Renovant ia:' Renovant B:‘‘Renovant Beng:‘‘Renovant
+128	19	“None	‘None	punct	eng:‘None ia:" None B:‘None Beng:‘None
+130	1	ap	ap-	punct	eng:ap ia:ap B:ap- Beng:ap- Bia:ap-
+130	3	exiled	exiled.	punct	eng:exiled ia:exiled B:exiled. Beng:exiled. Bia:exiled.
+130	8	Prio:	Prior	unknown->known	eng:Prio: ia:Prior B:Prior Beng:Prior
+130	9	S	S.	punct	eng:S ia:S. B:S. Beng:S. Bia:S.
+130	10	it:	it.	punct	eng:it: ia:it-. B:it. Beng:it. Bia:it.
+130	10	caugh!	caught	unknown->known	eng:caught ia:caught B:caught Beng:caught Bia:caught
+131	13	Frangois,	Francois,	unknown->known	eng:Frangois, ia:Francois, B:Francois, Beng:Francois, Bia:Frangois,
+138	8	fled.:	fled.	punct	eng:fled.- ia:fled. B:fled. Beng:fled. Bia:fled.
+154	17	con	con-	punct	eng:con ia:con- B:con- Beng:con- Bia:con-
+154	18	Alfonsc	Alfonso	unknown->known	eng:Alfonsc ia:Alfonso B:Alfonso Beng:Alfonso Bia:Alfonso
+154	19	trouble	trouble.	punct	eng:trouble ia:trouble. B:trouble. Beng:trouble. Bia:trouble.
+154	21	nomination	nomination,	punct	eng:nomination ia:nomination, B:nomination, Beng:nomination, Bia:nomination,
+154	23	goods	goods,	punct	eng:goods ia:goods, B:goods, Beng:goods, Bia:goods,
+154	25	per:	per-	punct	eng:per: ia:per- B:per- Beng:per- Bia:per-
+154	26	suct	such	unknown->known	eng:suck ia:such B:such Beng:such
+160	0	|		stray mark	
+161	0	|		stray mark	
+165	6	Ge:	Ge-	punct	eng:Ge- ia:Ge- B:Ge- Beng:Ge-
+168	20	allaris,	altaris,	majority	eng:allaris, ia:altaris,9 B:altaris, Beng:altaris, Bia:allaris,9
+171	3	seven:	seven-	punct	eng:seven: ia:seven- B:seven- Beng:seven- Bia:seven-
+172	0	III2.	1112.	figures	
+174	0	south-east,the	south-east, the	run together	
+175	1	instance:	instance.	punct	eng:-instance: ia:instance. B:instance. Beng:instance. Bia:instance.
+181	0	Reximmense,it	Reximmense, it	run together	
+183	5	alque	atque	majority	eng:alque ia:atque B:atque Beng:atque Bia:atque
+185	6	fili	filii	majority	eng:filii ia:filii B:filii Beng:filii Bia:filii
+186	15	glory,	glory,’	punct	eng:glory,’ ia:glory,' B:glory,’ Beng:glory,’ Bia:glory,'
+188	1	to	to.	punct	eng:to ia:to B:to. Beng:to. Bia:to.
+194	12	Vinattendue	l'inattendue	majority	eng:l'inattendue ia:1'inattendue B:l'inattendue Beng:l'inattendue Bia:1'inattendue
+194	0	1ob-	106-	figures	
+199	4	Which	which	punct	eng:which ia:which B:which Beng:which Bia:which
+199	14	Travellers”	Travellers’	punct	eng:Travellers’ ia:Travellers' B:Travellers’ Beng:Travellers’ Bia:Travellers'
+200	27	yama,	vama,	majority	eng:vama, ia:yama, B:vama, Beng:vama, Bia:yama,
+200	0	1’église].	l’église].	symbol	
+208	0	TheGreatCaptainis	The GreatCaptainis	run together	
+208	0	toSantiagoafter	to Santiago after	run together	
+209	22	“Ttem,	“Item,	unknown->known	eng:“Item, ia:"Item, B:“Item, Beng:“Item, Bia:"Item,
+209	26	1465.”5	1465.	unknown->known	eng:1465.5 ia:1465"* B:1465.5 Beng:1465.5
+210	0	cannily,as	cannily, as	run together	
+211	14	armes;	armes,	punct	eng:armes, ia:armeSj B:armes, Beng:armes,
+212	23	you,	you.	punct	eng:you, ia:you, B:you. Beng:you. Bia:you.
+218	0	agreed.12	agreed.^12	note number glued	
+223	9	stting	etting	majority	eng:»tting ia:etting B:etting Beng:etting Bia:tting
+225	9	revenanis,	revenants,	unknown->known	eng:revenanis, ia:revenants, B:revenants, Beng:revenants, Bia:revenants,
+226	8	Yakos	YAKOB	majority	eng:Yakos ia:YAKOB B:YAKOB Beng:YakoB Bia:YAKOB
+227	5	9g6,	996,	unknown->known	eng:9g6, ia:996, B:996, Beng:996, Bia:996,
+228	18	7.e.,	i.e.,	majority	eng:i.e., ia:i.e., B:2.e., Beng:4.e., Bia:i.e.,
+235	9	[7.	[i.	rare->common	eng:[i. ia:[i. B:[7. Beng:[;. Bia:[i.
+239	1	—DOuh,	—Ouh,	majority	eng:—Ouh, ia:— Ouh, B:—Ouh, Beng:—Ouh,
+239	17	lria	Iria	unknown->known	eng:Iria ia:Iria B:Iria Beng:Iria Bia:Iria
+240	16	~The	The	unknown->known	eng:~The ia:The B:The Beng:The
+243	0	>		stray mark	
+247	4	Corullón.	Corullén.	majority	eng:Corullén. ia:Corullon. B:Corullén. Beng:Corullén. Bia:Corullon.
+247	5	and	and-	punct	eng:and ia:and B:and- Beng:and- Bia:and-
+253	18	volo	voto	majority	eng:volo ia:voto B:voto Beng:voto Bia:voto
+257	14	shal!	shall	unknown->known	eng:shall ia:shall B:shal! Beng:shall Bia:shall
+258	21	others”	others’	punct	eng:others’ ia:others' B:others’ Beng:others’ Bia:others'
+258	24	nante,	name,	unknown->known	eng:namte, ia:name, B:name, Beng:name, Bia:name,
+265	0	|		stray mark	
+267	15	Det	Dei	unknown->known	eng:Det ia:Dei B:Dei Bia:Dei
+285	4	..	.	punct	eng:. ia:. B:. Beng:. Bia:.
+295	13	kaight	knight	unknown->known	eng:kaight ia:knight B:knight Beng:knight Bia:knight
+303	26	coast.7	coast.	unknown->known	eng:coast. ? ia:coast. 2? B:coast. Beng:coast. Bia:coast.27
+324	2	Moming-Star,	Morning-Star,	unknown->known	eng:Morning-Star, ia:Morning-Star,34 B:Morning-Star, Beng:Morning-Star, Bia:Morning-Star,34
+327	24	VII,	vii,	punct	eng:vii, ia:vii, B:vir, Beng:vii, Bia:vn,
+338	8	upward*	upward.	unknown->known	eng:upward® ia:upward?65 B:upward. Beng:upward. Bia:upward.65
+346	0	est.”7	est.”^7	note number glued	
+347	23	fcurth	fourth	unknown->known	eng:fcurth ia:fourth B:fourth Beng:fourth Bia:fourth
+348	10	Valencid,	Valencia,	unknown->known	eng:Valencid, ia:Valencia, B:Valencia, Beng:Valencia, Bia:Valencia,
+350	1	Adaq	Adad	unknown->known	eng:Adaq ia:Adaci B:Adad Beng:Adad Bia:Adad
+354	24	Italy...	Italy.	punct	eng:Italy. .. ia:Italy. B:Italy. Beng:Italy. Bia:Italy.
+355	24	tonitrus.	tonitrui.	majority	eng:tonitrus. ia:tonilrui. B:tonitrui. Beng:tonitrui. Bia:tonitrui.
+360	9	~The	The	unknown->known	eng:~The ia:The B:The Beng:The Bia:The
+361	0	|		stray mark	
+372	0	%		stray mark	
+373	10	lixeness	likeness	unknown->known	eng:likeness ia:Ikeness B:likeness Beng:likeness
+379	4	.sumed	sumed	unknown->known	eng:.sumed ia:sumed B:sumed Beng:sumed
+385	17	drón	drén	majority	eng:drén ia:dron B:drén Beng:drén Bia:dron
+391	7	all.*	all.	unknown->known	eng:all.** ia:all.24 B:all. Beng:all. Bia:all.24
+395	0	d	à	à read as d	
+402	13	Betimes.	betimes.	punct	eng:Betimes. ia:betimes. B:betimes. Beng:betimes. Bia:betimes.
+405	23	Which,	which,	punct	eng:which, ia:which, B:Which, Beng:which, Bia:which,
+429	26	nstances:	instances:	unknown->known	eng:nstances: ia:nstances: B:instances: Beng:instances: Bia:instances:
+432	15	Santiagiese	Santiagiiese	majority	eng:Santiagiiese ia:Santiagiiese B:Santiagiiese Beng:Santiagiiese Bia:Santiagiiese
+432	0	@	à	symbol	
+436	24	Isidore.	Isidore,	punct	eng:Isidore. ia:Isidore, B:Isidore, Beng:Isidore, Bia:Isidore,
+447	7	bourgeo:-	bourgeoi-	majority	eng:bowurgeoi- ia:bourgeoi- B:bourgeoi- Beng:bourgeoi- Bia:bourgeoi-
+450	0	*		stray mark	
+452	0	|		stray mark	
+462	26	.Renaissance,	Renaissance,	unknown->known	eng:.Renaissance, ia:.Renaissance, B:Renaissance, Beng:Renaissance, Bia:Renaissance,
+462	0	$.	S.	symbol	
+469	0	fagade|	fagade	symbol	
+472	10	trumeaz,	trumeau,	unknown->known	eng:trumeau, ia:trumeau, B:trumeau, Beng:frumeau, Bia:trumeau,
+478	0	~		stray mark	
+485	0	VArt,l,ii	VArt, l, ii	run together	
+486	5	Id.bid.,	ibid.,	unknown->known	eng:ibid., B:ibid., Beng:ibid.,
+487	28	59.	59-	punct	eng:59- B:59- Beng:59- Bia:**
+487	29	Sermim,	Sernin,	unknown->known	eng:Sermim, ia:Sernin, B:Sernin, Beng:Sernim, Bia:Sernin,
+487	0	|		stray mark	
+488	0	»		stray mark	
+490	13	Viszon	Vision	unknown->known	eng:Viszon ia:Vision B:Vision Beng:Vision Bia:Vision
+491	0	$.	S.	symbol	
+492	14	TII,	III,	unknown->known	eng:111, ia:III, B:111, Beng:III, Bia:III,
+493	4	cit,	cit.,	punct	eng:cit, ia:cit., B:ctí., Beng:cit., Bia:cit.,
+495	5	Iglesia;	Iglesia,	punct	eng:Iglesia; B:Iglesia, Beng:Iglesia, Bia:Iglesia,
+496	4	cil.,	cit.,	rare->common	eng:cil., ia:cit., B:cit., Beng:cit., Bia:cit.,
+496	12	gto	gio	unknown->known	eng:gto ia:gio B:gio Beng:gio Bia:gio
+497	11	Id,	Id.	punct	eng:Id, ia:Id. B:Id. Beng:Id. Bia:Id.
+497	0	|		stray mark	
+497	0	$	§	symbol	
+498	18	TV,	IV,	rare->common	eng:IV, B:IV, Beng:IV,
+498	29	abid.,	ibid.,	unknown->known	eng:1bid., ia:ibid., B:ibid., Beng:1bid., Bia:ibid.,
+498	0	1b.,	16.,	figures	
+498	0	4bid.,	ibid.,	symbol	
+499	0	|		stray mark	
+500	29	Triumph	Triumph,	punct	eng:Triumph ia:Triumph, B:Triumph, Beng:Triumph, Bia:Triumph,
+500	31	Dante	Dante,	punct	eng:Dante ia:Dante, B:Dante, Beng:Dante, Bia:Dante,
+501	12	117-118."	117-118.	punct	eng:117-118." ia:117-118. B:117-118. Beng:117-118.
+501	0	|		stray mark	
+501	0	©		stray mark	
+502	0	»		stray mark	
+503	30	l'Espagne—Cumont,	I'Espagne—Cumont,	majority	eng:I'Espagne—Cumont, ia:VEspagne — Cumont, B:I'Espagne—Cumont, Beng:I'Espagne—Cumont,
+504	0	*		stray mark	
+505	13	Cr.	Cf.	unknown->known	eng:Cf. B:O. Beng:Cf. Bia:Cf.
+505	16	Deacos,	Deacon,	unknown->known	eng:Deacos, ia:1 60, Deacon, 162. B:Deacon, Beng:Deacon, Bia:Deacon,
+505	24	Lusttania.	Lusitania.	unknown->known	eng:]. Leite de Vasconcelos, ReligiGoes da Lusstania. ia:Lusitania. B:Lusitania. Bia:Lusitania.
+505	32	xvi	xvi.	punct	eng:xvi ia:xvi. B:xvi. Beng:xvi.
+505	33	ibid.	ibid.,	punct	eng:ibid., B:¿bid., Beng:ibid., Bia:ibid.,
+505	0	«		stray mark	
+505	0	1bid.,	ibid.,	symbol	
+505	0	1bid.,	ibid.,	symbol	
+506	0	1bid.,	ibid.,	symbol	
+506	0	1bid.,	ibid.,	symbol	
+507	16	asabachos	azabaches	majority	eng:ezabachas ia:xxxii. azabaches B:azabaches Beng:azabaches Bia:azabaches
+507	18	TX,	IX,	rare->common	eng:1X, ia:IX, B:IX, Bia:IX,
+507	0	3s	35	figures	
+507	0	«5	5	symbol	
+508	2	Apri	April.	unknown->known	eng:Apri ia:April. B:April. Beng:April. Bia:April.
+508	8	IHermes,	Hermes,	unknown->known	eng:IHermes, ia:Hermes, B:Hermes, Beng:Hermes, Bia:Hermes,
+508	14	Tix,	lix,	majority	eng:Tix, ia:lix, B:lix, Beng:lix, Bia:lix,
+508	0	s8	58	figures	
+509	24	calis	calls	unknown->known	eng:calls ia:calls B:calls Beng:calls Bia:calls
+509	0	Compostellana,in	Compostellana, in	run together	
+510	3	Syriemne	Syrienne	majority	eng:Syriemne ia:Syrienne B:Syrienne Beng:Syrienne Bia:Syrienne
+510	17	cil.,	cit.,	rare->common	eng:cil., ia:cit., B:cit., Beng:cit., Bia:cit.,
+510	18	TX,	IX,	rare->common	eng:5d ia:op. cit., IX, p. 24. B:IX, Beng:IX, Bia:IX,
+510	29	g06,	906,	unknown->known	eng:906, ia:906, B:g06, Beng:9o6, Bia:906,
+510	0	S44.	544.	figures	
+510	0	Iv.	IV.	roman numeral	
+511	2	lv),	Iv),	unknown->known	eng:1v), ia:Iv), B:Iv), Beng:Iv), Bia:Iv),
+511	10	Bronges	Bronzes	unknown->known	eng:Bronges ia:Bronzes B:Bronzes Beng:Bronzes Bia:Bronzes
+511	19	l'Orient	I'Orient	majority	eng:I'Orient ia:I'Orient B:I'Orient Beng:I'Orient Bia:I'Orient
+511	0	Iv),	IV),	roman numeral	
+511	0	l’ Espagne	l’Espagne	apostrophe	
+512	20	cif.,	cit.,	unknown->known	eng:cit., ia:cit., B:cit., Beng:cit., Bia:cit.,
+512	28	TV,	IV,	rare->common	eng:IV, ia:IV, B:IV, Beng:IV, Bia:IV,
+512	33	ctt.,	cit.,	rare->common	eng:cit., ia:cit., B:cit., Beng:cit., Bia:cit.,
+512	0	*		stray mark	
+513	29	1bid.,	ibid.,	rare->common	eng:1bid., ia:ibid., B:ibid., Beng:1bid., Bia:ibid.,
+513	35	PP.	pp.	punct	eng:PP. ia:pp. p. 315. B:pp. Beng:pp. Bia:pp.
+513	0	1bid.,	ibid.,	symbol	
+514	9	Pp.	pp.	punct	eng:PP- ia:pp. B:pp. Beng:pp. Bia:pp.
+514	24	Kagserl.	Kaiserl.	majority	eng:Kagserl. ia:Kaiserl. B:Kaiserl. Beng:Kaiserl. Bia:Kaiserl.
+514	25	pp	pp.	punct	eng:pp ia:pp. B:pp. Beng:pp. Bia:pp.
+514	0	*		stray mark	
+515	22	cif.,	cit.,	unknown->known	eng:ctt., ia:cit., B:cit., Beng:cit., Bia:cit.,
+515	24	pp,	pp.	punct	eng:pp. ia:pp. B:PP. Beng:pp. Bia:pp.
+515	27	P.	p.	punct	eng:P- ia:26S. Lee, Eusebius p. B:p. Beng:p. Bia:p.
+517	27	7he	The	unknown->known	eng:The ia:The B:The Beng:The Bia:The
+517	0	»		stray mark	
+518	25	448	448.	punct	eng:448 ia:448. B:448. Beng:448.
+519	19	.	p.	rare->common	eng:. ia:p. B:p. Beng:p. Bia:p.
+519	29	L'Ornementatron	L'Ornementation	majority	eng:L'Ornementation ia:L'Ornementation B:L'Ornementation Beng:L'Ornementation Bia:L'Ornementation
+519	0	II45	1145	figures	
+520	31	VEglise	I'Eglise	majority	eng:U'Eglise ia:I'Eglise B:lEglise Beng:I'Eglise Bia:I'Eglise
+520	0	$.	S.	symbol	
+521	0	*		stray mark	
+526	7	Faegad	Faeqad	majority	eng:Faeqad ia:Faeqad B:Faegad Beng:Faeqad Bia:Faeqad
+528	21	l'Afrique	I'Afrique	majority	eng:l'Afrique ia:I'Afrique B:VAfrique Beng:I'Afrique Bia:I'Afrique
+528	21	VEspagne,	I'Espagne,	majority	eng:I'Espagne, ia:I'Espagne, B:I'Espagne, Beng:I'Espagne, Bia:VEspagne,
+530	0	$	§	symbol	
+531	0	$.	S.	symbol	
+534	17	Tajón,	Tajén,	majority	eng:Tajén, ia:Tajon, B:Tajén, Beng:Tajén, Bia:Taj6n,
+542	15	Hell.	Hell].	punct	eng:Hell. ia:Hell]. B:Hell]. Beng:Hell]. Bia:Hell].
+543	0	¢ame	came	symbol	
+548	22	(cexvii).	(ccxvii).	majority	eng:(cexvii). ia:(ccxvii). B:(ccxvii). Beng:(ccxvii). Bia:(ccxvii).
+549	18	(cexviii)	(ccxviii).	majority	eng:(ccxviiil). ia:(ccxviii). B:(ccxviii). Beng:(ccxviii). Bia:(ccxviii).
+553	18	(ccliti).	(ccliii).	majority	eng:(ccliii). ia:(ccliii). B:(ccliii). Beng:(ccliii). Bia:(ccliii).
+555	26	(ceci).	(ccci).	majority	eng:(ccci). ia:(ccci). B:(ceci). Beng:(ccci). Bia:(ccci).
+556	13	(ccexiii),	(ccexiii).	punct	eng:(ccexiii). ia:(cccxiii). B:(ccexiii). Beng:(ccexiii). Bia:(cccxiii).
+556	26	tiago.)	tiago.]	punct	eng:tiago.] ia:tiago.] B:tiago.] Beng:tiago.] Bia:tiago.]
+558	0	Iv	IV	roman numeral	
+565	14	leau.	1'eau.	majority	eng:1'eau. ia:1'eau. B:l'eau. Beng:1'eau. Bia:1'eau.
+565	0	1’eau.	l’eau.	symbol	
+566	16	cceur;	coeur;	majority	eng:cceur; ia:coeur; B:coeur; Beng:ceeur; Bia:coeur;
+567	0	1’église	l’église	symbol	
+568	0	I1	11	figures	
+568	0	1’église	l’église	symbol	
+570	0	VIIme	VII me	run together	
+570	0	|		stray mark	
+573	22	yut	out	unknown->known	eng:yut ia:out B:out Beng:yut Bia:out
+573	25	roceeded	proceeded	unknown->known	eng:oroceeded ia:proceeded B:proceeded Beng:proceeded Bia:proceeded
+574	0	[¢f.	[cf.	symbol	
+574	0	[¢f.	[cf.	symbol	
+576	14	Calzada.)	Calzada.]	punct	eng:Calzada.] ia:Calzada.} B:Calzada.] Beng:Calzada.] Bia:Calzada.]
+579	2	Which	which	punct	eng:‘which ia:which B:which Beng:which Bia:which
+585	0	*		stray mark	
+586	0	1s	is	is read as 1s	
+588	3	MS,	MS.	punct	eng:MS. ia:MS. B:MS. Beng:MS. Bia:MS.
+593	6	As.	As-	punct	eng:As. ia:As- B:As- Beng:As-
+593	7	lurianos.	turianos.	majority	eng:lurianos. ia:turianos. B:turianos. Beng:turianos.
+594	14	mar,	mar.	punct	eng:mar. ia:mar. B:mar, Beng:mar. Bia:mar.
+597	23	for	For	punct	eng:for ia:For B:For Beng:For Bia:For
+597	28	"rom	From	rare->common	eng:‘rom ia:?rom B:From Beng:From Bia:From
+603	5	ilii.	iiii.	majority	eng:iiii. ia:iiii. B:iiii. Beng:iiii. Bia:iiii.
+604	0	II20	1120	figures	
+606	0	©		stray mark	
+606	0	©		stray mark	
+607	0	\		stray mark	
+608	18	l'un	1'un	majority	eng:1'un ia:1'un B:l'un Beng:l'un Bia:1'un
+608	0	1’un	l’un	symbol	
+609	23	ilij	iiij	unknown->known	eng:iiij B:iiij Beng:iiij
+611	22	Cazasa	Cazas	unknown->known	eng:Cazas ia:Cazas B:Cazasa Beng:Cazasa Bia:Cazas
+612	16	l'un	1'un	majority	eng:1'un ia:Tun B:l'un Beng:1'un Bia:1'un
+612	0	1’un	l’un	symbol	
+613	8	Vij	vij	punct	ia:vij B:vij Beng:vij Bia:vij
+613	12	Vv	v	rare->common	eng:Vv ia:v B:v Beng:Vv Bia:v
+614	19	Royne......	Royne.	punct	ia:Royne. B:Royne. Beng:Royne.
+615	0	«		stray mark	
+615	0	»		stray mark	
+615	0	iS:	is:	capital in a word	
+617	18	tv.	iv.	rare->common	eng:tv. ia:iv. B:iv. Beng:iv. Bia:iv.
+617	20	QuEL	QUEL	punct	eng:QUEL ia:QUEL B:QuEL Beng:QUEL Bia:QUEL
+617	0	0s	05	figures	
+617	0	>		stray mark	
+617	0	ALLARAN	AL LA RAN	run together	
+618	0	|,	,	symbol	
+620	0	aBurgos..............._————e-—es..e..	a Burgos..............._————e-—es..e..	run together	
+621	0	4»	4	symbol	
+621	0	«e	e	symbol	
+621	0	>		stray mark	
+622	15	1j.	ij.	unknown->known	eng:ij. ia:ij. B:ij. Beng:ij. Bia:ij.
+622	0	_		stray mark	
+623	0	«		stray mark	
+623	0	>		stray mark	
+624	16	NICOLAs,	NICOLAS,	punct	eng:NICOLAS, ia:NICOLAS, B:NICOLAS, Beng:NICOLAS, Bia:NICOLAS,
+624	0	NoOsTRE	No OsTRE	run together	
+625	13	ville,	ville.	punct	eng:ville, ia:ville. i 1. B:ville. Beng:ville. Bia:ville.
+628	0	~~		stray mark	
+628	0	€..........._.e.ere-..	S..........._.e.ere-..	symbol	
+629	12	I’Anguille	1'Anguille	majority	eng:I’Anguille ia:1'Anguille B:1'Anguille Beng:I’Anguille Bia:1'Anguille
+629	0	1’Anguille	l’Anguille	symbol	
+629	0	l’ Anguille	l’Anguille	apostrophe	
+630	0	_		stray mark	
+631	0	e...»	e...	symbol	
+632	8	Catherine.	Catherine...	punct	eng:Catherine... B:Catherine... Beng:Catherine...
+632	0	|		stray mark	
+633	3	Villeneuve.	Villeneuve...	punct	eng:Villeneuve... B:Villeneuve... Beng:Villeneuve...
+633	3	.......	.....	punct	eng:..... B:..... Beng:.....
+633	11	PiLGriMs’	PILGRIMS'	punct	eng:PiLGriMs’ ia:PILGRIMS' B:PILGRIMS' Beng:PILGRIMS’ Bia:PILGRIMS'
+633	0	............—_e—..e>	............—_e—..e	symbol	
+633	0	Laurent-des-Faux........6	Laurent-des-Faux........^6	note number glued	
+633	0	«		stray mark	
+634	0	LeCheval...................	Le Cheval...................	run together	
+634	0	LeMeret....................	Le Mer et....................	run together	
+635	0	3l	31	figures	
+635	0	Salvaterie.......2	Salvaterie.......^2	note number glued	
+636	0	4l.	41.	figures	
+636	0	3l	31	figures	
+638	9	O	o	punct	eng:o ia:o B:O Beng:o Bia:o
+638	13	OTRAs,	OTRAS,	punct	eng:OtRrAS, ia:OTRAS, B:OTRAS, Beng:Otras, Bia:OTRAS,
+638	15	CoN	CON	punct	eng:CON ia:CON B:CON Beng:CON Bia:CON
+638	0	DESDE	DES DE	run together	
+639	0	«voi	voi	symbol	
+640	5	.Ambas	Ambas	unknown->known	eng:.Ambas ia:Ambas B:Ambas Beng:Ambas
+641	0	——m—.em...>	——m—.em...	symbol	
+641	0	Casas.............e_eecee.oe>	Casas.............e_eecee.oe	symbol	
+641	0	..........—ee.—.eoresoion>	..........—ee.—.eoresoion	symbol	
+642	0	hE	he	capital in a word	
+642	0	VillaReal.......................	Villa Real.......................	run together	
+643	0	«eeu	eeu	symbol	
+645	0	«ee...	ee...	symbol	
+645	0	ElBurén........................	El Burén........................	run together	
+649	11	Cantigas:	Cantigas.	punct	eng:Cantigas. ia:Cantigas. B:Cantigas. Beng:Cantigas. Bia:Cantigas.
+649	17	1902-IQII.	1902-1911.	unknown->known	eng:1902-1911. ia:1902-1911. B:I902-IQII. Beng:1902-1911. Bia:1902-1911.
+650	7	ARBER's	ARBER'S	punct	eng:ARBER'S ia:ARBER'S B:ARBER's Beng:ARBER’s Bia:ARBER'S
+650	16	AsHTON,	ASHTON,	punct	eng:AsatoN, ia:ASHTON, B:ASHTON, Beng:AsHTON, Bia:ASHTON,
+650	0	|		stray mark	
+650	0	de,los	de, los	run together	
+651	1	I'Ecole	1'Ecole	majority	eng:I'Ecole ia:1'Ecole B:1'Ecole Beng:I’Ecole Bia:1'Ecole
+651	9	GouLD,	GOULD,	punct	eng:GouLD, ia:GOULD, B:GOULD, Beng:GOULD, Bia:GOULD,
+651	16	louvrage	l'ouvrage	majority	eng:l'ouvrage ia:1'ouvrage B:l'ouvrage Beng:l'ouvrage Bia:1'ouvrage
+651	0	1’Ecole	l’Ecole	symbol	
+652	0	Pilgrims;Guide	Pilgrims; Guide	run together	
+653	7	Fióres	Fléres	majority	eng:Fléres ia:F16res B:Fléres Beng:Fléres Bia:Flores
+653	0	|		stray mark	
+654	0	1’Orient	l’Orient	symbol	
+655	1	BuTLER,	BUTLER,	punct	eng:BUTLER, ia:BUTLER, B:BUTLER, Beng:BUTLER,
+655	0	Xv.	XV.	roman numeral	
+655	0	_		stray mark	
+656	16	dernes.-	dernes.	punct	eng:dernes.- ia:dernes.* B:dernes. Beng:dernes. Bia:dernes.
+657	12	FRANZ.	Franz.	punct	eng:Franz. ia:FRANZ. B:Franz. Beng:Franz. Bia:FRANZ.
+658	3	DAUx,	Daux,	punct	eng:Daux, ia:DAUX, B:Daux, Beng:Daux, Bia:DAUX,
+658	0	1’Abbé).	l’Abbé).	symbol	
+658	0	NoGaLEs.	No GaLEs.	run together	
+659	15	DiEULAFOY,	DIEULAFOY,	punct	eng:DiEuLAFOY, ia:DIEULAFOY, B:DIEULAFOY, Beng:DieuLaFoy, Bia:DIEULAFOY,
+659	21	SicuLus.	SICULUS.	punct	eng:SicuLus. ia:SICULUS. B:SICULUS. Beng:Sicurus. Bia:SICULUS.
+659	22	Pransiated,	Translated,	unknown->known	eng:Transiated, ia:Translated, B:Translated, Beng:Translated, Bia:Translated,
+659	0	DIETERICH,	DIE TE RICH,	run together	
+659	0	1’Histoire	l’Histoire	symbol	
+660	20	]'Es-	1'Es-	majority	eng:I'Es- ia:1'Es- B:1'Es- Beng:I'Es- Bia:1'Es-
+660	0	1’Es-	l’Es-	symbol	
+661	9	SUS	sus	punct	eng:SUS ia:sus B:SUS Beng:sus Bia:sus
+662	11	1906..	1906.	punct	eng:1906.. ia:1906. B:1906. Beng:1906. Bia:1906.
+663	0	XXXVIII.	XX XV III.	run together	
+664	9	unfos,	unfos.	punct	eng:unfos. ia:unfos. B:unfos. Beng:unfos. Bia:unfos.
+664	0	~		stray mark	
+665	1	GovanTEs,	GOVANTES,	punct	eng:GovanTEs, ia:GOVANTES, B:GOVANTES, Beng:GOVANTES,
+665	13	GuUERLIN,	GUERLIN,	majority	eng:GuUERLIN, ia:GUERLIN, B:GUERLIN, Beng:GuUERLIN, Bia:GUERLIN,
+665	16	1918.	1913.	rare->common	eng:1913. ia:1913. B:1913. Beng:1913. Bia:I9I3-
+667	8	V.	v.	punct	ia:v. B:v. Bia:v.
+667	9	ISIORE	ISIDORE	unknown->known	eng:IsmorE ia:ISIDORE B:ISIDORE Beng:IsipoRE Bia:ISIDORE
+667	9	SEvILE.	SEVILLE.	unknown->known	eng:SEVILLE. ia:SEVILLE. B:SEVILLE. Beng:SEVILLE. Bia:SEVILLE.
+667	12	Sulit,	SUIT,	unknown->known	eng:Sulit, ia:SUIT, B:SUIT, Beng:Sulr, Bia:SUIT,
+667	22	JoINVILLE.	JOINVILLE.	punct	eng:JoINvILLE. ia:JOINVILLE. B:JOINVILLE. Beng:JOINVILLE. Bia:JOINVILLE.
+667	28	Ker,	KER,	punct	eng:Ker, ia:KER, B:KER, Beng:KER, Bia:KER,
+668	19	ROoMEA,	ROMEA,	majority	eng:RoMEA, ia:ROMEA, B:ROMEA, Beng:RoMEA, Bia:ROMEA,
+669	13	l'Epique	1'Epique	majority	eng:1'Epique ia:1'Epique B:l'Epique Beng:I’Epique Bia:1'Epique
+669	22	LawsoN,	LAWSON,	punct	eng:LawsoN, ia:LAWSON, B:LAWSON, Beng:LAawsoN, Bia:LAWSON,
+669	25	Leary,	LEARY,	punct	eng:Leary, ia:LEARY, B:LEARY, Beng:LEARY, Bia:LEARY,
+669	0	|		stray mark	
+669	0	1’Epique	l’Epique	symbol	
+669	0	deGascoigne,	de Gascoigne,	run together	
+670	22	Luke	LUKE	punct	eng:Luke ia:LUKE B:LUKE Beng:Luke Bia:LUKE
+670	22	oF	OF	punct	eng:oF ia:OF B:OF Beng:oF Bia:OF
+671	5	MAprazo,	MADRAZO,	unknown->known	eng:Mabprazo, ia:MADRAZO, B:MADRAZO, Beng:Mabrazo, Bia:MADRAZO,
+671	10	MaizEROY,	Maizeroy,	punct	eng:Maizeroy, ia:MAIZEROY, B:Maizeroy, Beng:Maizeroy, Bia:MAIZEROY,
+671	23	y	Y	punct	eng:vy ia:Y B:y Beng:Y Bia:Y
+672	1	Ra	Ra-	punct	eng:Ra ia:Ra- B:Ra. Beng:Ra- Bia:Ra-
+672	8	qu	que	unknown->known	eng:qu ia:que B:que Beng:que Bia:que
+672	9	Madrid	Madrid,	punct	eng:Madrid ia:Madrid, B:Madrid, Beng:Madrid, Bia:Madrid,
+672	10	188s.	1885.	unknown->known	eng:188s. ia:1885. B:1885. Beng:1883. Bia:1885.
+672	11	PpaL,	PIDAL,	unknown->known	eng:PpaL, ia:PIDAL, B:PIDAL, Beng:PipaL, Bia:PIDAL,
+672	12	Dresden	Dresden,	punct	eng:Dresden ia:Dresden, B:Dresden, Beng:Dresden, Bia:Dresden,
+672	18	Antolo.	Antolo-	punct	eng:Antolo. ia:Antolo- B:Antolo- Beng:Antolo-
+672	19	Madrid	Madrid,	punct	eng:Madrid ia:Madrid, B:Madrid, Beng:Madrid,
+672	0	Espaiiola,	Española,	ñ read as ii	
+672	0	LaPrimera	La Primera	run together	
+672	0	paiioles.	pañoles.	ñ read as ii	
+673	13	MiceHEL,	MICHEL,	unknown->known	eng:MiceHEL, ia:MICHEL, B:MICHEL, Beng:MICHEL, Bia:MICHEL,
+673	17	y	Y	punct	eng:Y ia:Y B:y Beng:Y Bia:Y
+673	21	MILET,	MILLET,	unknown->known	eng:MiLLET, ia:MILLET, B:MILLET, Beng:MiLLET, Bia:MILLET,
+673	25	MOoLINA,	MOLINA,	unknown->known	eng:MoLiNA, ia:MOLINA, B:MOLINA, Beng:MoLiNa, Bia:MOLINA,
+673	27	MOoLMENTI,	MOLMENTI,	majority	eng:MoLMENTI, ia:MOLMENTI, B:MOLMENTI, Beng:MorLMENTI, Bia:MOLMENTI,
+673	0	1’E-	l’E-	symbol	
+674	1	KR.	R.	unknown->known	eng:R. ia:R. B:R. Beng:R. Bia:R.
+674	1	Cust..	Cust.	punct	eng:Cust. ia:Cust. B:Cust. Beng:Cust.
+674	7	MoRrALES,	MORALES,	unknown->known	eng:MoRrALES, ia:MORALES, B:MORALES, Beng:MORALES, Bia:MORALES,
+674	7	DE.	DE,	punct	eng:DE, ia:DE. B:DE, Beng:DE, Bia:DE.
+674	0	>		stray mark	
+674	0	$.	S.	symbol	
+675	14	TAbbé).	I'Abbé).	majority	eng:I'Abbé). ia:1'Abbe-). B:I'Abbé). Beng:I'Abbé). Bia:1'Abbe).
+675	0	NoGués,	No Gués,	run together	
+677	1	I'Industrie	1'Industrie	majority	eng:I'Industrie ia:1'Industrie B:1'Industrie Beng:1'Industrie Bia:1'Industrie
+677	27	PorTER,	PORTER,	punct	eng:PorTER, ia:PORTER, B:PORTER, Beng:PORTER, Bia:PORTER,
+677	0	1’Industrie	l’Industrie	symbol	
+678	0	(M.1’Abbé).	(M.l’Abbé).	symbol	
+679	21	lsaurian	Isaurian	unknown->known	eng:Isaurian ia:Isaurian B:lsaurian Beng:Isaurian Bia:Isaurian
+679	26	Ramsay,	RAMSAY,	punct	eng:Ramsay, ia:RAMSAY, B:RAMSAY, Beng:Ramsay, Bia:RAMSAY,
+680	6	SaLoMON.	SALOMON.	punct	eng:SaLoMON. ia:SALOMON. B:SALOMON. Beng:SaLoMoN. Bia:SALOMON.
+680	21	Los.	LOS.	punct	eng:Los. ia:LOS. B:LOS. Beng:LOS. Bia:LOS.
+680	23	Rfos,	Rios,	unknown->known	eng:Rfos, ia:Rios, B:Ríos, Beng:Rios, Bia:Rios,
+680	0	RiaRo,	Ria Ro,	run together	
+680	0	|		stray mark	
+681	5	l'Ordre	1'Ordre	majority	eng:1'Ordre ia:1'Ordre B:1'Ordre Beng:1'Ordre Bia:1'Ordre
+681	12	RoprIGO	RODRIGO	unknown->known	eng:RobRrIGO ia:RODRIGO B:RODRIGO Beng:RODRIGO Bia:RODRIGO
+681	0	1’Ordre	l’Ordre	symbol	
+681	0	oF	of	capital in a word	
+682	0	|		stray mark	
+683	4	PRUDENCIO,	PRUDENCIO.	punct	eng:Prubpencio. ia:PRUDENCIO. B:PRUDENCIO. Beng:PrubpENCIO. Bia:PRUDENCIO.
+683	16	q	q.	punct	eng:q ia:q. B:q. Beng:q. Bia:q.
+684	3	C.	c.	punct	eng:c. ia:c. B:c. Beng:c. Bia:c.
+684	7	SoLER,	SOLER,	punct	eng:SOLER, ia:SOLER, B:SoLER, Beng:SOLER, Bia:SOLER,
+684	16	19710.	1910.	rare->common	eng:19710. ia:1910. B:1910. Beng:1910. Bia:1910.
+684	0	XVIIme	XVII me	run together	
+686	12	STrRzYGOWsKY,	STRZYGOWSKY,	majority	eng:STrRzYGOWsKY, ia:STRZYGOWSKY, B:STRZYGOWSKY, Beng:StrzvGowsky, Bia:STRZYGOWSKY,
+686	0	TorMo	Tor Mo	run together	
+687	8	VASARI,	Vasari,	punct	eng:Vasari, ia:VASARI, B:Vasari, Beng:Vasari, Bia:VASARI,
+687	10	ADoLFo.	ADOLFO.	punct	eng:ApoLFO. ia:ADOLFO. B:ADOLFO. Beng:ApOLFO. Bia:ADOLFO.
+687	0	TouTaIN,	Tou TaIN,	run together	
+688	25	RoBERT.	ROBERT.	punct	eng:ROBERT. ia:ROBERT. B:ROBERT, Beng:RoBerT, Bia:ROBERT.
+688	27	WkRIGHT,	WRIGHT,	unknown->known	eng:WriGHT, ia:WRIGHT, B:WRIGHT, Beng:WRIGHT, Bia:WRIGHT,
+689	9	WRrotH,	WROTH,	unknown->known	eng:WRrotH, ia:WROTH, B:WROTH, Beng:WRroTH, Bia:WROTH,
+689	16	1609—	1609-	punct	eng:1609- ia:1609- B:1609— Beng:1609— Bia:1609-
+694	0	I1I-	III-	roman numeral	
+694	0	|		stray mark	
+697	0	279,282,	279, 282,	run together	
+698	0	archbishop,III-114;coun-	archbishop, III-114; coun-	run together	
+698	0	$.	S.	symbol	
+699	0	1-397,395,	1-397, 395,	run together	
+699	0	83,113	83, 113	run together	
+699	0	1I-	II-	roman numeral	
+699	0	II-100,362;	II-100, 362;	run together	
+700	0	1-318,434,1I-453,	1-318, 434, 1I-453,	run together	
+701	0	I-23,26—9,	I-23, 26—9,	run together	
+701	0	374»	374	symbol	
+701	0	$.	S.	symbol	
+702	0	126,215,	126, 215,	run together	
+704	0	299,508;	299, 508;	run together	
+704	0	373,421,	373, 421,	run together	
+704	0	Emessa,II-182,11I-298,337,	Emessa, II-182, 11I-298, 337,	run together	
+705	0	1II-	III-	roman numeral	
+705	0	|		stray mark	
+706	0	272,278;	272, 278;	run together	
+706	0	205,229,	205, 229,	run together	
+706	0	I1I-192,226,	I1I-192, 226,	run together	
+707	0	Gaul,III-286;	Gaul, III-286;	run together	
+708	0	100,402,	100, 402,	run together	
+709	0	I-10,200,	I-10, 200,	run together	
+710	0	iL	il	capital in a word	
+711	0	Jordan,Maestre,	Jordan, Maestre,	run together	
+712	0	|		stray mark	
+713	0	I-171,296,1-145,	I-171, 296, 1-145,	run together	
+715	0	32,35,48,	32, 35, 48,	run together	
+715	0	$.	S.	symbol	
+717	0	Moscoso,Bernard	Moscoso, Bernard	run together	
+717	0	317,322,	317, 322,	run together	
+718	0	33,1	33, 1	run together	
+718	0	$.	S.	symbol	
+719	0	450,463,465;	450, 463, 465;	run together	
+720	0	262,265-9,	262, 265-9,	run together	
+720	0	257;S.	257; S.	run together	
+721	0	95,386,	95, 386,	run together	
+723	0	482,1II-401,	482, 1II-401,	run together	
+723	0	38,494	38, 494	run together	
+723	0	«		stray mark	
+724	0	4,5	4, 5	run together	
+725	0	Jerusalem,and	Jerusalem, and	run together	
+725	0	Domain,I-15,17,	Domain, I-15, 17,	run together	
+726	0	~		stray mark	
+727	0	337,341,367;	337, 341, 367;	run together	
+728	0	75,77,	75, 77,	run together	
+728	0	77,111;v.	77, 111; v.	run together	
+729	0	172,V.	172, V.	run together	
+729	0	€.	S.	symbol	
+729	0	Cascia,I-438,II-92	Cascia, I-438, II-92	run together	
+729	0	$.	S.	symbol	
+729	0	»		stray mark	
+730	0	140,148;S.	140, 148; S.	run together	
+730	0	75,77,	75, 77,	run together	
+730	0	,II-414;chapelof,	,II-414; chapelof,	run together	
+730	0	508,III-126;	508, III-126;	run together	
+731	0	HI-52;S.Ciprian,	HI-52; S.Ciprian,	run together	
+732	0	Sanctissimus,II1-228,231,	Sanctissimus, II1-228, 231,	run together	
+734	0	*		stray mark	
+734	0	|		stray mark	
+734	0	II-279,280	II-279, 280	run together	
+735	0	91,93,	91, 93,	run together	
+736	0	°		stray mark	
+736	0	Honnecourt,I-15,	Honnecourt, I-15,	run together	
+737	0	I-59,II-150;	I-59, II-150;	run together	
+737	0	%s.	S.	symbol	

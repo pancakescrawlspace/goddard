@@ -1,0 +1,75 @@
+# Hand corrections, applied by sj_build.py to the OCR text of each volume.
+# One per line:  VOL SCAN | wrong | right
+# The first line of that scan page holding the wrong text gets the right text.
+# Checked against the scans.
+
+# Volume I: contents
+v1 25 | CHAPTER : - PAGE | CHAPTER PAGE
+v1 25 | 1. INTENTIONS | I. INTENTIONS
+v1 25 | _V. ROMEROS EN ROMERÍA . . 93_ | V. _ROMEROS EN ROMERÍA_ . . 93
+v1 25 | Jaca: The Cathedral , . 187 | Jaca: The Cathedral . . 157
+v1 26 | Leyre . : ) . . 210 | Leyre . . 210
+v1 26 | Sangúesa | Sangüesa
+v1 26 | LOGRONO ROAD | LOGROÑO ROAD
+v1 26 | Along the Battlefield 2 . 381 | Along the Battlefield . . 381
+v1 26 | _Sieur des Orties . 3 . 431_ | _Sieur des Orties_ . . 431
+# Volume I: illustrations
+v1 27 | CARDINAL TAVERA . . . st | CARDINAL TAVERA . . . 51
+v1 27 | X Veh cen- | XVth cen-
+v1 27 | EUNATE . . i . .. . 23 | EUNATE . . . 231
+v1 27 | _Photogravure —_ | _Photogravure_
+v1 28 | SEPULCHRE . 40§ | SEPULCHRE . 405
+
+# Volume II: contents
+v2 15 | CHAPTER^? PAGE | CHAPTER PAGE
+v2 15 | IX. _CAPUT CASTELLAE 3_ | IX. _CAPUT CASTELLAE_ . . 3
+v2 15 | Las Huelgas IO | Las Huelgas . . 10
+v2 15 | XI. SAHAGÚN . E 118 | XI. SAHAGÚN . . 118
+v2 16 | Astorga . ; . 29 | Astorga . . 293
+v2 16 | MIÑO . , . 1381 | MIÑO . . 381
+# Volume II: illustrations
+v2 17 | S. JAMES, - _Frontispiece_ | S. JAMES, . . _Frontispiece_
+v2 17 | PORMA . . . Ms | PORMA . . . 45
+v2 17 | BENEVÍVERE ) DERE . . 14 | BENEVÍVERE . . 114
+v2 17 | BLACK-LETTER  . . 187 | BLACK-LETTER . . 157
+v2 17 | LEON —. . . 2858 | LEON . . 235
+v2 17 | RABANAL  . . 285 | RABANAL . . 285
+v2 17 | VIERZO . . 1354 | VIERZO . . 354
+v2 18 | JET + . 445 | JET . . 445
+
+# Volume III: contents
+v3 15 | _1. AÑO SANTO . : . . 3_ | I. _AÑO SANTO_ . . 3
+v3 15 | APOSTLE E 34 | APOSTLE . . 34
+v3 15 | . , : . “139 | . . 139
+v3 15 | As Pilgrims Pass . . . 7 | As Pilgrims Pass . . . 173
+v3 15 | Castle and Church , . BI | Castle and Church . . 181
+v3 15 | _Los Muertos Mandan . . 196_ | _Los Muertos Mandan_ . . 196
+v3 15 | SOULS . . 1221 | SOULS . . 221
+v3 15 | The Long Way : is. 245 | The Long Way . . 245
+v3 15 | Wizards . . 1814 | Wizards . . 314
+v3 16 | The Mortal Twin . ) . 33% | The Mortal Twin . . 334
+v3 16 | Eastern Road . HIGOS | Eastern Road . . 365
+v3 16 | SUMMING UP . . - . 378 | SUMMING UP . . 373
+v3 16 | The _Chantiey, , 3 . 379_ | The _Chantier_ . . 379
+v3 16 | Twelfth Ges | Twelfth Cen-
+v3 16 | tury Sculpture . 4 . 386 | tury Sculpture . . 386
+v3 16 | Sorting . . . . . 1407 | Sorting . . . . . 407
+v3 16 | II. MA _CALEBASSE, C’EST MA COM-_ | II. _MA CALEBASSE, C’EST MA COM-_
+v3 16 | _PAGNE . . . . “7_ | _PAGNE_ . . . . 417
+v3 16 | the Pillar^? | the Pillar
+v3 16 | (AA. ss). 508 | (AA. SS.) . 508
+v3 17 | The Great Hymn of S. Tes - . 530 | The Great Hymn of S. James . 530
+v3 17 | _La Grande Chanson des Pélerins_ | _La Grande Chanson des Pèlerins_
+v3 17 | _de S. Jacques , . 536_ | _de S. Jacques_ . . 536
+v3 17 | S. Paul.^? . 553 | S. Paul . . 553
+v3 17 | BIBLIOGRAPHY . . e. 62 | BIBLIOGRAPHY . . 621
+v3 17 | . INDEX . . . . . 604 | INDEX . . 664
+# Volume III: illustrations
+v3 19 | _Photogravure facing page . fa . 154_ | _Photogravure facing page_ . . 54
+v3 19 | BLUE HYDRANGEAS . = .  . . 7 | BLUE HYDRANGEAS . . 77
+v3 19 | _PUERTA SANTA — 109_ | _PUERTA SANTA_ . . 109
+v3 19 | _PUERTA DE LAS PLATERÍAS . . 145_ | _PUERTA DE LAS PLATERÍAS_ . . 145
+v3 19 | _Photogravure facing page . : . 262_ | _Photogravure facing page_ . . 262
+v3 19 | PILGRIM— FROM SILOS 305 | PILGRIM—FROM SILOS . 305
+v3 20 | COINS :. L . . : . 355 | COINS . . 355
+v1 441 | “Door of the Holy | Door of the Holy

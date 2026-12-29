@@ -1,0 +1,117 @@
+scan	line	ocr	now	why	readings
+16	0	£.,	g.,	symbol	
+16	0	d	à	à read as d	
+21	0	Mondoiiedo	Mondoñedo	ñ read as ii	
+23	0	1s	is	is read as 1s	
+27	0	*		stray mark	
+34	18	ro00.	1000.	unknown->known	eng:1000. ia:1000.
+34	0	^None	^1	vlm: note number	
+38	16	forma	form	unknown->known	eng:form ia:form
+39	0	I1,	11,	figures	
+46	0	^1	^11	vlm: note number	
+50	20	alongit,	along it,	majority	eng:along it, ia:along it,
+50	0	|		stray mark	
+61	0	^None	^5	vlm: note number	
+64	0	^4	^11	vlm: note number	
+66	0	(0b.	(06.	figures	
+67	0	^3	^13	vlm: note number	
+73	20	telis	tells	rare->common	eng:tells ia:tells
+73	0	>		stray mark	
+81	0	#		stray mark	
+83	0	19oo	1900	figures	
+84	0	^1	^5	vlm: note number	
+94	0	^None	^5	vlm: note number	
+95	0	toSantiago	to Santiago	run together	
+96	0	^None	^6	vlm: note number	
+102	12	Alyscamps:	Alyscamps.	punct	eng:Alyscamps. ia:Alyscamps.
+105	0	~		stray mark	
+110	0	^1	^11	vlm: note number	
+115	0	^1	^15	vlm: note number	
+129	0	^0	^10	vlm: note number	
+129	0	^2	^12	vlm: note number	
+132	0	^9	^15	vlm: note number	
+133	0	^None	^16	vlm: note number	
+136	0	^1	^8	vlm: note number	
+146	0	^2	^23	vlm: note number	
+149	23	thisgreat	this great	majority	eng:this great ia:this great
+149	0	^7	^27	vlm: note number	
+151	0	paralleledmagnificence,and	paralleledmagnificence, and	run together	
+155	0	^0	^30	vlm: note number	
+155	0	Magdalen.>	Magdalen.	symbol	
+156	19	kmight	knight	unknown->known	eng:knight ia:knight
+164	0	d	à	à read as d	
+182	14	Fabricio,	Fabricio.	punct	eng:Fabricio. ia:Fabricio.
+186	0	Tarrazona.4	Tarrazona.^4	note number glued	
+190	0	^None	^1	vlm: note number	
+191	0	¢.,	e.,	symbol	
+193	0	^None	^5	vlm: note number	
+196	0	^None	^1	vlm: note number	
+198	0	$.	S.	symbol	
+199	0	tHe	the	capital in a word	
+202	0	Peiia,	Peña,	ñ read as ii	
+211	0	^None	^5	vlm: note number	
+213	0	aScrip-	a Scrip-	run together	
+232	14	1t,	it,	rare->common	eng:it, ia:it,
+234	11	mname	name	unknown->known	eng:name ia:name
+240	21	heux	lieux	majority	eng:lieux ia:lieux
+241	0	go8	908	figures	
+242	0	*		stray mark	
+260	0	soy,reyDon	soy, reyDon	run together	
+266	0	^None	^1	vlm: note number	
+281	0	^0	^10	vlm: note number	
+282	0	^13	^12	vlm: note number	
+285	8	calgar,	calzar,	majority	eng:calzar, ia:calzar,
+293	23	comtort	comfort	unknown->known	eng:comfort ia:comfort
+295	18	Agreat	A great	majority	eng:A great ia:A great
+309	16	lts	Its	unknown->known	eng:Its ia:Its
+314	0	g2.	92.	figures	
+318	0	|		stray mark	
+326	0	^None	^1	vlm: note number	
+342	20	oftered,	offered,	rare->common	eng:offered, ia:offered,
+361	0	^None	^1	vlm: note number	
+365	12	comtortable,	comfortable,	unknown->known	eng:comfortable, ia:comfortable,
+365	0	@ufs	œufs	symbol	
+365	0	d	à	à read as d	
+367	0	on,when	on, when	run together	
+371	15	hada	had	unknown->known	eng:had ia:had
+383	0	*		stray mark	
+387	0	^1	^11	vlm: note number	
+389	0	^3	^13	vlm: note number	
+393	0	^1	^5	vlm: note number	
+393	0	1399,sends	1399, sends	run together	
+396	0	says,s	says, s	run together	
+407	0	^1	^2	vlm: note number	
+422	0	_		stray mark	
+434	0	Calataiiazor	Calatañazor	ñ read as ii	
+437	0	both.4	both.^4	note number glued	
+441	0	|		stray mark	
+441	0	>		stray mark	
+454	8	thc	the	unknown->known	eng:the ia:the
+467	1	land7	land	unknown->known	eng:land7 ia:land27
+477	22	No,	No.	punct	eng:No. ia:No.
+477	0	©		stray mark	
+479	0	*		stray mark	
+479	0	*		stray mark	
+479	0	*		stray mark	
+479	0	d’ Espagne,	d’Espagne,	apostrophe	
+485	0	*		stray mark	
+486	20	lxv.	Ixv.	majority	eng:Ixv. ia:Ixv.
+486	0	p.7.	p. 7.	run together	
+487	0	*		stray mark	
+490	6	Histotre	Histoire	unknown->known	eng:Histoire ia:Histoire
+490	0	|		stray mark	
+490	0	l’ Art,	l’Art,	apostrophe	
+491	0	11,pp.337-8.	11, pp. 337-8.	run together	
+492	17	73-77.	73-77-	punct	eng:73-77- ia:73-77-
+492	0	*		stray mark	
+494	2	Church	church	punct	eng:church ia:church
+494	0	1b.,	16.,	figures	
+496	22	ctt.,	cit.,	rare->common	eng:cit., ia:cit.,
+496	0	i1,	11,	figures	
+496	0	*		stray mark	
+497	21	*Cahier	4 Cahier	majority	eng:4 Cahier ia:4 Cahier
+497	0	I1.,	11.,	figures	
+497	0	Iv,	IV,	roman numeral	
+497	0	$	§	symbol	
+498	0	4So	450	figures	
+499	0	XXvII.	XXVII.	roman numeral	
