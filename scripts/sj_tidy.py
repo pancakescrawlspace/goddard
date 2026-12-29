@@ -50,7 +50,7 @@ def _split_word(w, lex, words):
     return w.replace(c, ' '.join(best))
 
 
-def tidy_page(lines, lex, words, index=False):
+def tidy_page(lines, lex, words, index=False, side=False):
     log = []
 
     def tok_list():
@@ -74,6 +74,38 @@ def tidy_page(lines, lex, words, index=False):
             if not w.replace('_', '').replace('*', '') or JUNK_ONLY.fullmatch(w.replace('_', '').replace('*', '')):
                 log.append((old, '', 'stray mark'))
                 continue
+            # --- asterisks: the book prints none; OCR reads raised note numbers and
+            # quotation marks in small type (side notes) as *
+            if '*' in w and not index:
+                q = w.replace('*', '').replace('_', '')
+                if q and not re.search(r'\w', q):                           # ‘*  *’  “*
+                    if ti == len(toks) - 1 and prev:                         # at the end of a line: closing
+                        prev['t'] += '”'
+                        log.append((old, prev['t'], 'asterisk for a quote'))
+                        continue
+                    if nxt is not None and nxt in toks:                      # else opening
+                        nxt['t'] = '“' + nxt['t'].lstrip('“‘"')
+                        log.append((old, nxt['t'], 'asterisk for a quote'))
+                        continue
+                w = re.sub(r'(?<=\w)\*[\'’]', '’', w)                       # L*'idee
+                w = re.sub(r'([“‘"])\*|\*(?=[”’])', r'\1', w)                # “*Restau-
+                w2 = re.sub(r'^([_(]*[—–-]*)\*(?=[A-Za-zÀ-ÿ])', r'\1“', w)   # —*Inas- -> —“Inas-
+                if w2 != w:
+                    w, why = w2, 'asterisk for a quote'
+                m = re.fullmatch(r'(.*[\w.,;:!?”’)])\*([_]*)', w)
+                if m:
+                    if ti + 1 < len(toks) and 'sup' in toks[ti + 1]:        # Dozy’s.*^4
+                        w, why = m.group(1) + m.group(2), 'asterisk for a note number'
+                    elif side:                                                # a side note: a closing quote
+                        w, why = m.group(1) + '”' + m.group(2), 'asterisk for a quote'
+                    else:                                                     # a note number, unread
+                        t2 = dict(t, t=m.group(1) + m.group(2))
+                        new.append(t2)
+                        new.append({'sup': 1, 'bbox': t['bbox'], 'read': False, 'val': None, 'vc': 0})
+                        log.append((old, t2['t'] + '^?', 'asterisk for a note number'))
+                        continue
+                if '*' in w:
+                    w, why = w.replace('*', ''), 'stray mark'
             w = re.sub(r'^([_*]*)[~>«»]+(?=\w)', r'\1', w)
             w = re.sub(r'(?<=[\w.,;:”’)])[®©>«»~]+(?=[_*]*$)', '', w)
             # --- symbols read for letters
@@ -137,7 +169,7 @@ def tidy_page(lines, lex, words, index=False):
                 w, why = w2, 'run together'
             # --- a note number glued to the word before it ("Tarrazona.4", "Life,55")
             m = re.fullmatch(r'([_*]*)(.*[A-Za-z]{3}[.,;:”’)]+)(\d{1,2})([_*]*)', w)
-            if m and not index and not re.match(r'(pp?|vol|cap|fol|n|no|ch|Pl|l)\.', m.group(2)) and \
+            if m and not index and not side and not re.match(r'(pp?|vol|cap|fol|n|no|ch|Pl|l)\.', m.group(2)) and \
                     not (ti + 1 < len(toks) and 'sup' in toks[ti + 1]):
                 t2 = dict(t, t=m.group(1) + m.group(2) + m.group(4))
                 new.append(t2)

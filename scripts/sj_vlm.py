@@ -46,10 +46,25 @@ INDEX_PROMPT = ("This is one column of the index of an English book of 1920 abou
 
 
 def post(path, body, timeout=900):
-    req = urllib.request.Request(OLLAMA + path, data=json.dumps(body).encode(),
+    req = urllib.request.Request(OLLAMA + path, data=None if body is None else json.dumps(body).encode(),
                                  headers={'Content-Type': 'application/json'})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
+
+
+def loaded_size(model):
+    """The memory Ollama reports for the loaded model (bytes), or None."""
+    try:
+        for m in post('/api/ps', None, timeout=30).get('models', []):
+            if m.get('name') == model or m.get('model') == model:
+                return m.get('size')
+    except (OSError, ValueError):
+        pass
+    return None
+
+
+def unload(model):
+    post('/api/generate', {'model': model, 'keep_alive': 0}, timeout=120)
 
 
 def can_think(model):
@@ -107,7 +122,19 @@ def main():
     todo = [(s, r) for s in scans for r in regions(vol, s)
             if not os.path.exists(os.path.join(out, f'page-{s:04d}.{r[0]}.txt'))]
     print(f'{model} {vol}: {len(todo)} regions to read', flush=True)
+    base = None
     for k, (scan, (name, box, prompt)) in enumerate(todo, 1):
+        # Ollama's runner (mlx) grows from page to page until the machine swaps and
+        # each page takes three times as long: reload the model when it has grown
+        # by a third
+        if k % 10 == 2:
+            size = loaded_size(model)
+            if size and base is None:
+                base = size
+            elif size and base and size > base * 4 // 3:
+                print(f'{model}: loaded size {size / 2**30:.1f} GB (was {base / 2**30:.1f} GB): reloading', flush=True)
+                unload(model)
+                base = None
         img = Image.open(os.path.join(WORK, vol, 'img', f'page-{scan:04d}.png')).convert('L')
         x0, y0, x1, y1 = box
         crop = img.crop((max(0, x0 - 8), max(0, y0 - 8), min(img.width, x1 + 8), min(img.height, y1 + 8)))

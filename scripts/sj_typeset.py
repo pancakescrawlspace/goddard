@@ -129,7 +129,8 @@ def small_caps(words):
         if re.match(r"[dl]’", core):                   # d’Ancona
             out.append(low[:2] + low[2:3].upper() + low[3:])
             continue
-        out.append(low if core in PARTICLES and out else
+        initial = len(core) == 1 and low.rstrip('),;:]”’').endswith('.')    # "E. N.", "A. Kingsley"
+        out.append(low if core in PARTICLES and out and not initial else
                    re.sub(r'[a-záéíóúñüçàè]', lambda m: m.group(0).upper(), low, count=1))
     return '{{' + ' '.join(out) + '}}'
 
@@ -163,8 +164,24 @@ def caps_runs(txt, bibliography, appendix=False):
             return ' '.join(out + words[k:])
         return txt
     if appendix:
-        return re.sub(r"(?<![\w{])((?:[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ’'.,\-]+(?: |$|(?=\t)))+)",
-                      lambda m: small_caps(m.group(1).split()) + (' ' if m.group(1).endswith(' ') else ''), txt)
+        def sc(w):          # a word in small capitals: two letters or more, no roman numeral
+            c = re.sub(r'[^A-ZÁÉÍÓÚÑÜ]', '', w)
+            return len(c) >= 2 and not re.fullmatch(r'[IVXLCDM]+', c)
+
+        def run(m):
+            out, grp = [], []
+            for w in m.group(1).split():
+                if sc(w):
+                    grp.append(w)
+                    continue
+                if grp:
+                    out.append(small_caps(grp))
+                    grp = []
+                out.append(w)
+            if grp:
+                out.append(small_caps(grp))
+            return ' '.join(out) + (' ' if m.group(1).endswith(' ') else '')
+        return re.sub(r"(?<![\w{])((?:[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ’'.,\-]+(?: |$|(?=\t)))+)", run, txt)
     if re.fullmatch(r"[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ’'\-]+(?: [A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ’'\-]+){0,2},", txt):
         return small_caps(txt.split(' '))
     return txt

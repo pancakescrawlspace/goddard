@@ -73,3 +73,13 @@ v3 19 | _Photogravure facing page . : . 262_ | _Photogravure facing page_ . . 26
 v3 19 | PILGRIM— FROM SILOS 305 | PILGRIM—FROM SILOS . 305
 v3 20 | COINS :. L . . : . 355 | COINS . . 355
 v1 441 | “Door of the Holy | Door of the Holy
+v3 535 | 1754. ir | 1754.
+v1 21 | fo the | to the
+v1 338 | entrep6t | entrepôt
+v1 495 | Logroño, I11— | Logroño, III—
+v2 440 | ing13; | in 913;
+v2 525 | pp.,229-232. | pp. 229-232.
+v3 208 | GreatCaptainis | Great Captain is
+v3 505 | XiX-XX. | XIX-XX.
+v3 552 | AlfonsolIX, | Alfonso IX,
+v3 653 | BOoNNAULT | BONNAULT

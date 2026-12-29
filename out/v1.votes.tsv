@@ -1,117 +1,1080 @@
 scan	line	ocr	now	why	readings
-16	0	£.,	g.,	symbol	
+15	0	Pere	Père	vlm	
+15	0	esther	either	vlm	
+16	0	£.,	g.,	vlm	
+16	0	iater-	inter-	vlm	
 16	0	d	à	à read as d	
-21	0	Mondoiiedo	Mondoñedo	ñ read as ii	
-23	0	1s	is	is read as 1s	
+16	0	TheCult	The Cult	run together (side note)	
+17	0	Marin.	Marín.	vlm	
+18	0	Pélerins,	Pèlerins,	vlm	
+18	0	piéces	pièces	vlm	
+18	0	—a	— a	vlm	
+20	0	cf	of	vlm: kept, the OCR readings agree	
+20	0	Angel	Ángel	vlm	
+21	0	BrYn	BRYN	vlm	
+21	0	Canénigo	Canónigo	vlm	
+21	0	Mondoiiedo	Mondoñedo	vlm	
+22	0	Seuthey	Southey	vlm: kept, the OCR readings agree	
+23	0	1s	is	vlm	
 27	0	*		stray mark	
+30	0	ultrejal	ultreja!	vlm	
+31	0	apparaft	apparaît	vlm	
 34	18	ro00.	1000.	unknown->known	eng:1000. ia:1000.
 34	0	^None	^1	vlm: note number	
 38	16	forma	form	unknown->known	eng:form ia:form
 39	0	I1,	11,	figures	
+41	0	Stein, —	Stein,—	vlm	
+42	0	^3		vlm: note number dropped	
+43	0	Béle,	Bâle,	vlm	
+43	0	Sangtiesa;	Sangüesa;	vlm	
+44	0	ouvraiges	ouvrages	vlm: kept, the OCR readings agree	
+44	0	Chateau	Château	vlm	
+45	0	*I’ve	“I’ve	asterisk for a quote (side note)	
+46	0	“Iwas	“I was	vlm	
+46	0	“Pai	“J’ai	vlm	
 46	0	^1	^11	vlm: note number	
+48	0	thescruple	the scruple	vlm	
+48	0	TI	I	vlm	
+48	0	amd	and	vlm	
+48	0	Gémez	Gómez	vlm	
+49	0	1	I	vlm	
 50	20	alongit,	along it,	majority	eng:along it, ia:along it,
-50	0	|		stray mark	
+50	0	|		vlm: dropped	
+50	0	along it,	along it,	vlm	
+53	0	of ;	of;	vlm	
+55	0	.So	So	vlm	
+56	0	tor	for	vlm	
+58	0	pélerins	pèlerins	vlm	
+58	0	protégent,	protègent,	vlm	
+58	0	lumiére	lumière	vlm	
+58	0	a	à	vlm	
+58	0	recompense,	récompense,	vlm	
+58	0	a	à	vlm	
+58	0	pélerinage,	pèlerinage,	vlm	
+58	0	derniére	dernière	vlm	
+58	0	méme	même	vlm	
+58	0	ume	une	vlm	
+58	0	L*'idee	L’idee	symbol	
+59	0	inthe	in the	vlm	
+59	0	placesonit.	places on it.	vlm	
+59	0	...'!	. .	vlm	
+59	0	a	à	vlm	
+59	0	deja	déjà	vlm	
+59	0	2	à	vlm	
+59	0	pelerinage	pèlerinage	vlm	
+59	0	a	à	vlm	
+59	0	déja,	déjà,	vlm	
+59	0	procéde	procède	vlm	
+59	0	manuscript	manuscrit	vlm: kept, the OCR readings agree	
+59	0	modéles	modèles	vlm	
+59	0	.	.^1	vlm: note number added	
+59	0	d’ Espagne	d’Espagne	apostrophe (side note)	
+61	0	Roland, — either	Roland,—either	vlm	
 61	0	^None	^5	vlm: note number	
+62	0	Frange	France	vlm: kept, the OCR readings agree	
+62	0	la	là	vlm	
+62	0	Logrofio.	Logroño.	vlm	
+64	0	-Castrojeriz,	Castrojeriz,	vlm	
 64	0	^4	^11	vlm: note number	
 66	0	(0b.	(06.	figures	
+66	0	(06.	(ob.	vlm	
+67	0	gúesa.	güesa.	vlm	
+67	0	yct	yet	vlm	
+67	0	Sangiiesa,	Sangüesa,	vlm	
 67	0	^3	^13	vlm: note number	
+68	0	‘of	of	vlm	
+69	0	..	. .	vlm	
+69	0	Gelmirez,	Gelmírez,	vlm	
+69	0	ts	is	vlm	
+69	0	ITI	III	vlm	
+70	0	festivitatibus	festivitibus	vlm: kept, the OCR readings agree	
 73	20	telis	tells	rare->common	eng:tells ia:tells
-73	0	>		stray mark	
-81	0	#		stray mark	
+73	0	>		vlm: dropped	
+74	0	S.-	S.	vlm	
+74	0	 Pil-	Pil-	vlm	
+76	0	.		vlm: dropped	
+77	0	“And	And	vlm	
+81	0	N4jera,	Nájera,	vlm	
+81	0	#	it	vlm	
+82	0	téte	tête	vlm	
+82	0	git,	gît,	vlm	
+82	0	a	à	vlm	
+82	0	end	and	vlm	
 83	0	19oo	1900	figures	
-84	0	^1	^5	vlm: note number	
+83	0	sand —there	sand—there	vlm	
+83	0	credible —which	credible—which	vlm	
+84	0	ot	of	vlm	
+85	0	S:	S.	vlm	
+86	0	A postolic	Apostolic	vlm	
+87	0	088	988	vlm	
+88	0	Gelmirez;	Gelmírez;	vlm	
+89	0	|		stray mark (side note)	
+90	0	A postolic	Apostolic	vlm	
+91	0	revised,	revised;	vlm	
+92	0	Atriños,	Airiños,	vlm	
 94	0	^None	^5	vlm: note number	
-95	0	toSantiago	to Santiago	run together	
+95	0	toSantiago	to Santiago	vlm	
 96	0	^None	^6	vlm: note number	
+97	0	journey —and	journey—and	vlm	
+98	0	II.	III.	vlm	
+98	0	1.	I.	vlm	
+99	0	Bodies:	Bodies	vlm	
+99	0	VII.	VIII.	vlm	
+99	0	vi.	VI.	vlm	
+99	0	^3		vlm: note number dropped	
+100	0	Judios,	Judíos,	vlm	
+100	0	he:	he	vlm	
+100	0	Marin	Marín	vlm	
+100	0	praise: — Holy	praise:—Holy	vlm	
 102	12	Alyscamps:	Alyscamps.	punct	eng:Alyscamps. ia:Alyscamps.
-105	0	~		stray mark	
+102	0	Ginés,	Ginès,	vlm	
+102	0	Alyscamps.	Alyscamps:	vlm	
+102	0	‘writer	writer	vlm	
+103	0	course: —S.	course:—S.	vlm	
+105	0	~		vlm: dropped	
+105	0	tookthemin.	took them in.	vlm	
+105	0	firestayed	fire stayed	vlm	
+105	0	^2		vlm: note number dropped	
+105	0	^None		vlm: note number dropped	
+107	0	draughced	draughted	vlm: kept, the OCR readings agree	
+107	0	Castafiola	Castañola	vlm	
+108	0	‘		vlm: dropped	
+108	0	who	“who	vlm	
+108	0	^144		vlm: note number dropped	
+109	0	Theroad	The road	vlm	
+109	0	Marin,	Marín,	vlm	
+109	0	^None		vlm: note number dropped	
+110	0	Pélerins	Pèlerins	vlm	
 110	0	^1	^11	vlm: note number	
+112	0	albergaría	albergaria	vlm	
+112	0	Etuves	Étuves	vlm	
+113	0	Vian,	Vián,	vlm	
+113	0	Maria	María	vlm	
+113	0	Goildn	Goilán	vlm	
+113	0	Martin	Martín	vlm	
 115	0	^1	^15	vlm: note number	
+116	0	Camarifias	Camariñas	vlm	
+119	0	a	à	vlm	
+119	0	gráce.	grâce.	vlm	
+119	0	primes	prîmes	vlm	
+121	0	stars — “qua	stars—”qua	vlm	
+121	0	follows: —* one	follows:—”one	vlm	
+121	0	— Guillaume	—Guillaume	vlm	
+121	0	pélerin	pèlerin	vlm	
+121	0	Vv	V	vlm	
+122	0	equales.”	aequales.”	vlm: kept, the OCR readings agree	
+123	0	Reggio,*	Reggio,	vlm	
+123	0	lemagne,””	lemagne,”	vlm	
+123	0	Reggio,	Reggio,^3	vlm: note number added	
+123	0	*Whanne	“Whanne	asterisk for a quote (side note)	
+124	0	Rio	Río	vlm	
+125	0	serit	sent	vlm	
+125	0	lin	lán	vlm	
+125	0	Dozy’s.*	Dozy’s.*^4	vlm: note number added	
+125	0	Dozy’s.*	Dozy’s.	asterisk for a note number	
+126	0	pelerinage,”	pèlerinage,”	vlm	
+126	0	“jusqu”	“jusqu’	vlm	
+126	0	A	à	vlm	
+127	0	10035)	1005)	vlm	
+127	0	Benoit-sur-Loire,	Benoît-sur-Loire,	vlm	
+128	0	Morales,”	Morales,	vlm	
+128	0	Morales,	Morales,^7	vlm: note number added	
+129	0	souls.'	souls.	vlm	
+129	0	“'		vlm: dropped	
+129	0	Bénézet,'	Bénézet,	vlm	
 129	0	^0	^10	vlm: note number	
+129	0	1360,	1360,^11	vlm: note number added	
 129	0	^2	^12	vlm: note number	
+130	0	Fernandez,	Fernández,	vlm	
+131	0	Maria	María	vlm	
+131	0	Christi.	Christi.^14	vlm: note number added	
+132	0	whatsoever.'	whatsoever.	vlm	
+132	0	toil	toll	vlm	
 132	0	^9	^15	vlm: note number	
 133	0	^None	^16	vlm: note number	
-136	0	^1	^8	vlm: note number	
+133	0	^None		vlm: note number dropped	
+137	0	ye.	yet.	vlm	
+137	0	Jámes,	Jâmes,	vlm	
+137	0	^None		vlm: note number dropped	
+138	0	Pére	Père	vlm	
+139	0	.		vlm: dropped	
+139	0	Genevieve,	Geneviève,	vlm	
+140	0	.		vlm: dropped	
+140	0	Alonso —and	Alonso—and	vlm	
+140	0	emerald — which	emerald—which	vlm	
+141	0	Mandeta	Mandetta	vlm	
+141	0	S.,	S.	vlm	
+141	0	^None		vlm: note number dropped	
+142	0	heir,” —and	heir,'—and	vlm	
+142	0	Kin	kin	vlm	
+142	0	soit	so it	vlm	
+142	0	cost.”	cost.'	vlm	
+143	0	.		vlm: dropped	
+143	0	service’	service.’	vlm	
+144	0	Diaz	Díaz	vlm	
+145	0	Compiégne.	Compiègne.	vlm	
+145	0	«		stray mark (side note)	
+145	0	»		stray mark (side note)	
 146	0	^2	^23	vlm: note number	
+147	0	leters	letters	vlm	
+147	0	Compiégne,	Compiègne,	vlm	
+147	0	^None		vlm: note number dropped	
 149	23	thisgreat	this great	majority	eng:this great ia:this great
+149	0	this great	this great	vlm	
+149	0	dis:	dis-	vlm	
 149	0	^7	^27	vlm: note number	
-151	0	paralleledmagnificence,and	paralleledmagnificence, and	run together	
+150	0	Visitale	Visítale	vlm	
+150	0	.		vlm: dropped	
+150	0	Visitale	Visítale	vlm	
+151	0	paralleledmagnificence,and wroughtsilver.	paralleled magnificence, and wrought silver.	vlm	
+151	0	:		vlm: dropped	
+151	0	paralleled magnificence, and wrought silver.	par alle led magnificence, and wrought silver.	run together	
+152	0	cross, —	cross,—	vlm	
+152	0	fulfills	fulfils	vlm: kept, the OCR readings agree	
+152	0	Guadelupe.	Guadalupe.	vlm: kept, the OCR readings agree	
+155	0	Magdalen.>	Magdalen.	vlm	
+155	0	showssome	shows some	vlm	
+155	0	A ppendix	Appendix	vlm	
+155	0	-on	on	vlm	
 155	0	^0	^30	vlm: note number	
-155	0	Magdalen.>	Magdalen.	symbol	
+155	0	mine.”*	mine.”	asterisk for a note number	
 156	19	kmight	knight	unknown->known	eng:knight ia:knight
-164	0	d	à	à read as d	
+156	0	romería	romeria	vlm	
+156	0	Gelmirez	Gelmírez	vlm	
+157	0	1	I	vlm	
+157	0	Pélerinage	Pèlerinage	vlm	
+157	0	-Italian	Italian	vlm	
+157	0	^None		vlm: note number dropped	
+161	0	journcying	journeying	vlm	
+164	0	a	à	vlm	
+164	0	fierement	fièrement	vlm	
+164	0	prophétes	prophètes	vlm	
+164	0	a	à	vlm	
+164	0	d	à	vlm	
+164	0	báton	bâton	vlm	
+164	0	al	il	vlm	
+164	0	pelerinage	pèlerinage	vlm	
+164	0	A-t-ilceint sesreins	A-t-il ceint ses reins	vlm	
+166	0	deld.	delà.	vlm	
+173	0	‘above	above	vlm	
+175	0	topples,	topples.	vlm	
+177	0	léme,	lême,	vlm	
+177	0	Castiles, ”	Castiles,”	vlm	
+178	0	trontier	frontier	vlm: kept, the OCR readings agree	
 182	14	Fabricio,	Fabricio.	punct	eng:Fabricio. ia:Fabricio.
-186	0	Tarrazona.4	Tarrazona.^4	note number glued	
+182	0	mould -	mould-	vlm	
+182	0	facades	façades	vlm	
+182	0	Aragon !—	Aragon!—	vlm	
+182	0	Cd	Cá	vlm: kept, the OCR readings agree	
+182	0	IT	II	vlm	
+183	0	-		vlm: dropped	
+185	0	dependent—' For	dependent—”For	vlm	
+185	0	citiesrights.	cities rights.	vlm	
+185	0	st	si	vlm	
+185	0	“ Nos” —the	“Nos”—the	vlm	
+186	0	Tarrazona.4	Tarrazona.	vlm	
+186	0	diviner.””	diviner.”	vlm	
+187	0	Theking’s	The king’s	vlm	
+187	0	greatcathedrals	great cathedrals	vlm	
+187	0	atit.	at it.	vlm	
 190	0	^None	^1	vlm: note number	
 191	0	¢.,	e.,	symbol	
+192	0	Ramirez	Ramírez	vlm	
+193	0	Benoit-sur-Loire,	Benoît-sur-Loire,	vlm	
+193	0	Garcia,	García,	vlm	
 193	0	^None	^5	vlm: note number	
+193	0	Limoges	Limoges^6	vlm: note number added	
+194	0	Benoit-sur-Loire,	Benoît-sur-Loire,	vlm	
+195	0	^2		vlm: note number dropped	
 196	0	^None	^1	vlm: note number	
-198	0	$.	S.	symbol	
-199	0	tHe	the	capital in a word	
-202	0	Peiia,	Peña,	ñ read as ii	
+197	0	turesthatenclose	tures that enclose	vlm	
+197	0	|		stray mark (side note)	
+198	0	silite,	sitite,	vlm	
+198	0	transile,	transite,	vlm	
+198	0	related —yet	related—yet	vlm	
+198	0	$.	S.	vlm	
+199	0	ot	of	vlm: kept, the OCR readings agree	
+199	0	tHe	the	vlm	
+202	0	Peiia,	Peña,	vlm	
+202	0	Martinez,	Martínez,	vlm	
+207	0	|		stray mark (side note)	
+211	0	Garcia	García	vlm	
+211	0	Garcia,	García,	vlm	
 211	0	^None	^5	vlm: note number	
-213	0	aScrip-	a Scrip-	run together	
+212	0	Ramirez,	Ramírez,	vlm	
+213	0	aScrip-	a Scrip-	vlm	
+213	0	Onthe	On the	vlm	
+214	0	-on	on	vlm	
+215	0	‘between	between	vlm	
+215	0	.		vlm: dropped	
+215	0	kings: —for	kings:—for	vlm	
+216	0	Iam	I am	vlm	
+216	0	^None		vlm: note number dropped	
+217	0	century — the	century—the	vlm	
+217	0	established —and	established—and	vlm	
+221	0	ot	of	vlm: kept, the OCR readings agree	
+222	0	1759.	759.	vlm	
+222	0	wall !	wall!	vlm	
+222	0	Batallador,	Batallador.	vlm	
+223	0	Ramirez	Ramírez	vlm	
+223	0	Sangúesa	Sangüesa	vlm	
+224	0	«		stray mark (side note)	
+224	0	«		stray mark (side note)	
+227	0	Ibn-ag-Cairafi	Ibn-aç-Çairafi	vlm: kept, the OCR readings agree	
+229	0	when	“when	vlm	
 232	14	1t,	it,	rare->common	eng:it, ia:it,
+232	0	AT	At	vlm	
+232	0	pelerin-	pèlerin-	vlm	
+232	0	plutót	plutôt	vlm	
+232	0	ton	t’on	vlm	
+232	0	ITI	III	vlm	
 234	11	mname	name	unknown->known	eng:name ia:name
+234	0	bad	had	vlm: kept, the OCR readings agree	
 240	21	heux	lieux	majority	eng:lieux ia:lieux
 241	0	go8	908	figures	
-242	0	*		stray mark	
-260	0	soy,reyDon	soy, reyDon	run together	
+241	0	Ramirez	Ramírez	vlm	
+242	0	*		vlm: dropped	
+243	0	every -	every-	vlm	
+244	0	Ardéche,	Ardèche,	vlm	
+244	0	couid	could	vlm	
+245	0	V al-de-	Val-de-	vlm	
+245	0	S.J	S.	vlm	
+245	0	uan	Juan	vlm	
+245	0	Martin	Martín	vlm	
+250	0	ot	of	vlm: kept, the OCR readings agree	
+252	0	—		vlm: dropped	
+252	0	1	I	vlm	
+252	0	Chih-Wén,	Chih-Wên,	vlm	
+253	0	“ Magister	“Magister	vlm	
+253	0	Madrazo”	Madrazo	vlm	
+253	0	Madrazo	Madrazo^7	vlm: note number added	
+254	0	“*	“=—who	asterisk for a quote (side note)	
+255	0	facade.	façade.	vlm	
+256	0	iu	in	vlm	
+257	0	Notre- Dame-la-Grande	Notre-Dame-la-Grande	vlm	
+257	0	facade,	façade,	vlm	
+259	0	Sangúesa.	Sangüesa.	vlm	
+259	0	tabric	fabric	vlm	
+259	0	tor	for	vlm: kept, the OCR readings agree	
+259	0	Notre- Dame-	Notre-Dame-	vlm	
+260	0	Sangúesa	Sangüesa	vlm	
+260	0	Sangiesa	Sangüesa	vlm	
+260	0	soy,reyDon	soy, rey Don	vlm	
+260	0	Sangiiesa.	Sangüesa.	vlm: kept, the OCR readings agree	
+265	0	Sangiesa	Sangüesa	vlm	
+265	0	Sangúesa,	Sangüesa,	vlm	
+265	0	Sangiiesa	Sangüesa	vlm	
+266	0	ot	of	vlm: kept, the OCR readings agree	
 266	0	^None	^1	vlm: note number	
+267	0	occupies.	occupies	vlm	
+270	0	Maria	María	vlm	
+270	0	facade:	façade:	vlm	
+271	0	Aslate	As late	vlm	
+271	0	ot	of	vlm: kept, the OCR readings agree	
+271	0	Sangúesa	Sangüesa	vlm	
+272	0	Sanguesa.	Sangüesa.	vlm	
+273	0	ot	of	vlm	
+275	0	shatts	shafts	vlm	
+275	0	Etampes	Étampes	vlm	
+276	0	ot	of	vlm: kept, the OCR readings agree	
+276	0	cutermost	outermost	vlm	
+277	0	^None		vlm: note number dropped	
+278	0	Sangiiesa	Sangüesa	vlm: kept, the OCR readings agree	
+278	0	Brantóme,	Brantôme,	vlm	
+280	0	toit	to it	vlm	
+281	0	Sangúesa	Sangüesa	vlm	
+281	0	Sangitesa,	Sangüesa,	vlm	
 281	0	^0	^10	vlm: note number	
+282	0	Sangiesa,	Sangüesa,	vlm	
+282	0	1504	1594	vlm	
+282	0	ot	of	vlm: kept, the OCR readings agree	
+282	0	Sangúesa,	Sangüesa,	vlm	
+282	0	Sangiiesa	Sangüesa	vlm	
+282	0	gúesa.””	güesa.	vlm	
+282	0	güesa.	güesa.^11	vlm: note number added	
 282	0	^13	^12	vlm: note number	
 285	8	calgar,	calzar,	majority	eng:calzar, ia:calzar,
+285	0	acompanar:	acompañar:	vlm	
+289	0	“ he	“he	vlm	
+290	0	voilette;	voilettes	vlm	
+290	0	city, —the	city,—the	vlm	
+291	0	crépe	crêpe	vlm	
+291	0	daring,	daring;	vlm	
+292	0	Aneas	Æneas	vlm	
 293	23	comtort	comfort	unknown->known	eng:comfort ia:comfort
+294	0	...	. . .	vlm	
+294	0	Constitucion,	Constitución,	vlm	
 295	18	Agreat	A great	majority	eng:A great ia:A great
+295	0	A great	A great	vlm	
+295	0	Thiswasin	This was in	vlm	
+296	0	1120,	1129,	vlm	
+301	0	-		vlm: dropped	
+302	0	sélo	sólo	vlm	
+303	0	Mainst	Against	vlm	
+308	0	quite.	quite	vlm	
 309	16	lts	Its	unknown->known	eng:Its ia:Its
+309	0	el	et	vlm	
+309	0	1413.*	1413.	vlm	
+309	0	-Of	Of	vlm	
+309	0	.		vlm: dropped	
+309	0	1413.	1413.^8	vlm: note number added	
+310	0	á	a	vlm	
+310	0	priors	priori	vlm	
+311	0	toa	to a	vlm	
+311	0	ot	of	vlm: kept, the OCR readings agree	
+313	0	panel.!'	panel.	vlm	
+313	0	1	I	vlm	
+313	0	fitteenth-century	fifteenth-century	vlm	
+313	0	the.	the	vlm	
+313	0	panel.	panel.^11	vlm: note number added	
 314	0	g2.	92.	figures	
-318	0	|		stray mark	
+314	0	“ Ambrosius.—Finis	“Ambrosius.—Finis	vlm	
+314	0	“ Joannes.—In	“Joannes.—In	vlm	
+314	0	i,	ii,	vlm	
+314	0	“ Joel. —Germinaverunt	“Joel.—Germinaverunt	vlm	
+314	0	IO.	19.	vlm	
+314	0	“ Jeremias.—Ego	“Jeremias.—Ego	vlm	
+314	0	“ Angelus.—Beati	“Angelus.—Beati	vlm	
+314	0	Ps.-ei, 92.	Ps. ci, 72.	vlm	
+315	0	Rodriguez	Rodríguez	vlm	
+315	0	Corothatfillsupthenave	Coro that fills up the nave	vlm	
+315	0	vincialwork.	vincial work.	vlm	
+315	0	il,	ii,	vlm	
+316	0	-		vlm: dropped	
+318	0	Itsufficed.	It sufficed.	vlm	
+318	0	Puentela	Puente la	vlm	
+318	0	trod |	trod!	vlm	
+318	0	\Y%	V	vlm	
+324	0	‘and	and	vlm	
 326	0	^None	^1	vlm: note number	
+328	0	-		vlm: dropped	
+330	0	Sangúesa,	Sangüesa,	vlm	
+330	0	zina.*	zina.	vlm	
+330	0	zina.	zina.^1	vlm: note number added	
+331	0	tweltth,	twelfth,	vlm	
+331	0	Provencals,	Provençals,	vlm	
+331	0	Ramirez,	Ramírez,	vlm	
+332	0	tall	fall	vlm	
+333	0	for-Genoese,	for Genoese,	vlm	
+333	0	1083	1085	vlm	
+334	0	Ramén	Ramón	vlm	
+337	0	ot	of	vlm: kept, the OCR readings agree	
+338	0	entrep6t	entrepôt	vlm: kept, the OCR readings agree	
+339	0	ot	of	vlm: kept, the OCR readings agree	
+340	0	eas:	east	vlm	
+340	0	Sangúesa	Sangüesa	vlm	
 342	20	oftered,	offered,	rare->common	eng:offered, ia:offered,
+345	0	airection	direction	vlm	
+345	0	“At	At	vlm	
+345	0	Lake	Like	vlm	
+345	0	ms mino	mighty	vlm	
+346	0	undivined-	undivined	vlm	
+350	0	Galin-	Galín-	vlm	
+352	0	lin	[in	vlm: kept, the OCR readings agree	
+352	0	ot	of	vlm: kept, the OCR readings agree	
+354	0	dela	de la	vlm	
+354	0	Pefia.	Peña.	vlm	
+356	0	well moulded	well-moulded	vlm	
+356	0	Sangiiesa,	Sangüesa,	vlm: kept, the OCR readings agree	
+356	0	Carrién	Carrión	vlm	
+356	0	Sangúesa,	Sangüesa,	vlm	
+356	0	ot	of	vlm	
+357	0	shatts	shafts	vlm	
+361	0	répoussé	repoussé	vlm	
 361	0	^None	^1	vlm: note number	
+362	0	Ramirez	Ramírez	vlm	
 365	12	comtortable,	comfortable,	unknown->known	eng:comfortable, ia:comfortable,
-365	0	@ufs	œufs	symbol	
-365	0	d	à	à read as d	
-367	0	on,when	on, when	run together	
+365	0	@ufs	œufs	vlm	
+365	0	d	à	vlm	
+365	0	themselves, —	themselves,—	vlm	
+366	0	4.	i.	vlm	
+366	0	Ramirez	Ramírez	vlm	
+367	0	on,when	on, when	vlm	
+368	0	Ramirez	Ramírez	vlm	
+369	0	ot	of	vlm: kept, the OCR readings agree	
+369	0	Lépez	López	vlm	
+370	0	—*Inas-	—“Inas-	asterisk for a quote	
 371	15	hada	had	unknown->known	eng:had ia:had
-383	0	*		stray mark	
+371	0	Jews.”?	Jews.”	vlm	
+372	0	4	á	vlm	
+372	0	4	á	vlm	
+372	0	4	á	vlm	
+372	0	romeria	romería	vlm	
+372	0	romeria.	romería.	vlm	
+373	0	lt	It	vlm	
+374	0	pure:	pure	vlm	
+376	0	an	on	vlm	
+377	0	5.	S.	vlm	
+378	0	trom	from	vlm: kept, the OCR readings agree	
+379	0	facade	façade	vlm	
+380	0	I.	1.	vlm	
+380	0	Evangelist ;	Evangelist;	vlm	
+381	0	ot	of	vlm: kept, the OCR readings agree	
+382	0	Sanchez	Sánchez	vlm	
+382	0	Pefia	Peña	vlm	
+383	0	*		vlm: dropped	
+383	0	ot	of	vlm	
 387	0	^1	^11	vlm: note number	
+388	0	cf	of	vlm: kept, the OCR readings agree	
 389	0	^3	^13	vlm: note number	
-393	0	^1	^5	vlm: note number	
-393	0	1399,sends	1399, sends	run together	
+390	0	facade	façade	vlm	
+392	0	Garcia	García	vlm	
+392	0	Garcia	García	vlm	
+392	0	Sangúesa,	Sangüesa,	vlm	
+392	0	with’	with	vlm	
+393	0	Dei.’	Dei.”	vlm	
+393	0	“Irache	Irache	vlm	
+393	0	“*Operuit	“Operuit	vlm	
+393	0	Sangúesa	Sangüesa	vlm	
+393	0	1399,sends	1399, sends	vlm	
+393	0	tin	tín	vlm	
+394	0	Maria	María	vlm	
+394	0	Ndjera,	Nájera,	vlm: kept, the OCR readings agree	
+394	0	Garcia	García	vlm	
+394	0	Peñalen,;	Peñalen;	vlm	
+394	0	play :	play:	vlm	
+395	0	gesle	geste	vlm	
+396	0	says,s	says,	vlm: kept, the OCR readings agree	
+396	0	says,s	says,s^5	vlm: note number added	
 396	0	says,s	says, s	run together	
+397	0	architect— come	architect—”come	vlm	
+398	0	him?	him	vlm	
+398	0	him	him^7	vlm: note number added	
+399	0	torty	forty	vlm	
+402	0	LOGRONO	LOGROÑO	vlm	
+403	0	bea	be a	vlm	
+403	0	contract,’	contract,	vlm	
+403	0	contract,	contract,^1	vlm: note number added	
+404	0	tavoured	favoured	vlm	
+405	0	ot	of	vlm: kept, the OCR readings agree	
+405	0	it.	it.^5	vlm: note number added	
+406	0	Logrofio	Logroño	vlm	
+406	0	Logrofio	Logroño	vlm	
+407	0	Espafia,	España,	vlm	
 407	0	^1	^2	vlm: note number	
+409	0	name,	name.	vlm	
+409	0	Diaz	Díaz	vlm	
+409	0	**		stray mark (side note)	
+410	0	Rpaniard	Spaniard	vlm	
+410	0	Sangúesa	Sangüesa	vlm	
+412	0	‘Little,	“Little,	vlm	
+413	0	facade,	façade,	vlm	
+414	0	flaving	flaying	vlm	
+415	0	“this	this	vlm	
+416	0	honourably.	honourably.^8	vlm: note number added	
+417	0	Logrofio	Logroño	vlm	
+418	0	Logrofio	Logroño	vlm	
+419	0	approched,	approached,	vlm: kept, the OCR readings agree	
+419	0	river	rjver	vlm	
+419	0	Bégue	Bègue	vlm	
+422	0	ot	of	vlm: kept, the OCR readings agree	
 422	0	_		stray mark	
-434	0	Calataiiazor	Calatañazor	ñ read as ii	
-437	0	both.4	both.^4	note number glued	
+423	0	Jorge !	Jorge!	vlm	
+424	0	Fernandez	Fernández	vlm	
+427	0	theit	their	vlm	
+428	0	ot	of	vlm	
+428	0	Chálons	Châlons	vlm	
+428	0	Rhóne,	Rhône,	vlm	
+428	0	Saturday.”	Saturday.”^2	vlm: note number added	
+429	0	other.?	other.	vlm	
+430	0	“ peopled	“peopled	vlm	
+433	0	“sort	sort	vlm	
+433	0	.		vlm: dropped	
+433	0	-		vlm: dropped	
+434	0	Chronicle:	Chronicle	vlm	
+434	0	roor	1001	vlm	
+434	0	Calataiiazor	Calatañazor	vlm	
+434	0	Chronicle	Chronicle^3	vlm: note number added	
+435	0	Ndjera,	Nájera,	vlm	
+435	0	Ndjera,	Nájera,	vlm	
+435	0	él	el	vlm	
+435	0	Garcia	García	vlm	
+437	0	both.4	both.	vlm	
+437	0	both.	both.^4	vlm: note number added	
+438	0	Martinez	Martínez	vlm	
+438	0	Garcia	García	vlm	
+438	0	Sanchez	Sánchez	vlm	
+438	0	Martinez	Martínez	vlm	
+438	0	Lampérezs	Lampérez	vlm: kept, the OCR readings agree	
+438	0	Alcazar,	Alcázar,	vlm	
+438	0	Uruñuela.	Uruñuela.^6	vlm: note number added	
+439	0	stalls;	stalls,	vlm	
+440	0	the,	the	vlm	
+440	0	«		stray mark (side note)	
 441	0	|		stray mark	
 441	0	>		stray mark	
+442	0	the,	the	vlm	
+442	0	— Michael	—Michael	vlm	
+442	0	ts	is	vlm	
+444	0	Govantes:	Govantes	vlm	
+444	0	Govantes	Govantes^1	vlm: note number added	
+450	0	D,	D.	vlm	
+452	0	sites	site’s	vlm	
 454	8	thc	the	unknown->known	eng:the ia:the
+454	0	Bermudez;	Bermúdez;	vlm	
+454	0	Bermúdez;	Bermúdez;^7	vlm: note number added	
+454	0	Madoz*	Madoz*^8	vlm: note number added	
+454	0	^0	^10	vlm: note number	
+454	0	Quintero,	Quintero,^11	vlm: note number added	
+454	0	^2	^12	vlm: note number	
+454	0	Madoz*	Madoz	asterisk for a note number	
+455	0	Marti	Martí	vlm	
+456	0	^7	^17	vlm: note number	
+457	0	it‘is	it is	vlm	
+459	0	Gandia.	Gandía.	vlm	
+459	0	Garcia	García	vlm	
+459	0	Ursula	Úrsula	vlm	
+459	0	Garcia,	García,	vlm	
+460	0	Cean	Ceán	vlm	
+460	0	Bermudez	Bermúdez	vlm	
+464	0	IT	II	vlm	
+466	0	aprés	après	vlm	
+466	0	tull	full	vlm	
+466	0	1	I	vlm	
 467	1	land7	land	unknown->known	eng:land7 ia:land27
+467	0	^2	^27	vlm: note number	
+469	0	^None	^1	vlm: note number	
+471	0	in:	in	vlm	
+471	0	Florez	Flórez	vlm	
+471	0	Maria	María	vlm	
+471	0	^None	^5	vlm: note number	
+473	0	“Here	Here	vlm	
+473	0	Carrión”	Carrión	vlm	
+473	0	Carrión	Carrión^7	vlm: note number added	
+474	0	Florez	Flórez	vlm	
+475	0	pes	Spes	vlm	
+475	0	guect.	guest.	vlm: kept, the OCR readings agree	
+475	0	Najera,	Nájera,	vlm	
+475	0	^None	^8	vlm: note number	
 477	22	No,	No.	punct	eng:No. ia:No.
+477	0	*In	In	vlm	
+477	0	Pp.	pp.	vlm	
+477	0	L’ Architecture	L’Architecture	vlm	
+477	0	West —Rivoira	West—Rivoira	vlm	
+477	0	1	I	vlm	
+477	0	^None	^1	vlm: note number	
+477	0	2	^2 2	vlm: note number added	
+477	0	3	^3 3	vlm: note number added	
+477	0	In	^4 In	vlm: note number added	
 477	0	©		stray mark	
-479	0	*		stray mark	
+478	0	11,	II,	vlm	
+478	0	Toléde	Tolède	vlm	
+478	0	s	^5 s	vlm: note number added	
+478	0	7	^7 7	vlm: note number added	
+478	0	^3	^8	vlm: note number	
+478	0	9	^9 9	vlm: note number added	
+479	0	*		vlm: dropped	
+479	0	Frangais,	Français,	vlm	
+479	0	11,	II,	vlm	
+479	0	Freres,	Frères,	vlm	
+479	0	Bibliotheque	Bibliothèque	vlm	
+479	0	asserted}	asserted]	vlm	
+479	0	*	^1 *	vlm: note number added	
+479	0	^3	^2	vlm: note number	
+479	0	3	^3 3	vlm: note number added	
+479	0		^4 	vlm: note number added	
 479	0	*		stray mark	
 479	0	*		stray mark	
 479	0	d’ Espagne,	d’Espagne,	apostrophe	
-485	0	*		stray mark	
+480	0	1	I	vlm: kept, the OCR readings agree	
+480	0	dates.and	dates and	vlm	
+480	0	3 Murguia,	Murguía,	vlm	
+480	0	II	III	vlm	
+480	0	1.	l.	vlm	
+480	0	Túbingen,	Tübingen,	vlm	
+480	0	1.	l.	vlm: kept, the OCR readings agree	
+480	0	1.	l.	vlm: kept, the OCR readings agree	
+480	0	1.	l.	vlm: kept, the OCR readings agree	
+480	0	TI,	III,	vlm	
+480	0	$		vlm: dropped	
+480	0	s	^5 s	vlm: note number added	
+480	0		^6 	vlm: note number added	
+480	0	7	^7 7	vlm: note number added	
+480	0	3	^8 3	vlm: note number added	
+480	0	9	^9 9	vlm: note number added	
+480	0	“1	^11 “1	vlm: note number added	
+480	0	^4	^1	vlm: note number	
+480	0	^3	^2	vlm: note number	
+480	0	Murguía,	^3 Murguía,	vlm: note number added	
+480	0	4	^4 4	vlm: note number added	
+480	0	5	^5 5	vlm: note number added	
+481	0	Recuetls	Recueils	vlm	
+481	0	Congrés	Congrès	vlm	
+481	0	1: P,	P.	vlm	
+481	0	p-	p.	vlm	
+481	0	Mersetana,	Merseiana,	vlm	
+481	0	Etudes	Études	vlm	
+481	0	7	^7 7	vlm: note number added	
+481	0	^None	^8	vlm: note number	
+481	0	9	^9 9	vlm: note number added	
+481	0	P.	^11 P.	vlm: note number added	
+481	0	‘«	^14 ‘«	vlm: note number added	
+482	0	Predicatorum,	Prædicatorum,	vlm	
+482	0	1,	I,	vlm	
+482	0	Iglesta,	Iglesia,	vlm	
+482	0	+		vlm: dropped	
+482	0	3 Murguia,	Murguía,	vlm	
+482	0	Lattérasre	Littéraire	vlm	
+482	0	!		vlm: dropped	
+482	0	Epiques—	Épiques—	vlm	
+482	0	Pelerins	Pèlerins	vlm	
+482	0	15	^15 15	vlm: note number added	
+482	0	^1	^16	vlm: note number	
+482	0		^1 	vlm: note number added	
+482	0	Murguía,	^3 Murguía,	vlm: note number added	
+482	0		^4 	vlm: note number added	
+482	0	5	^5 5	vlm: note number added	
+483	0	cotgne, XX VII,	coigne, XXVII,	vlm	
+483	0	6	^6 6	vlm: note number added	
+483	0	7	^7 7	vlm: note number added	
+483	0	9	^9 9	vlm: note number added	
+484	0	Glastonoury	Glastonbury	vlm: kept, the OCR readings agree	
+484	0	X XX T—Acta	XXI—Acta	vlm	
+484	0	lglesia—	Iglesia—	vlm	
+484	0	Galicio—Murguía,	Galicia—Murguía,	vlm	
+484	0	Galicta—López	Galicia—López	vlm	
+484	0	hago	tiago	vlm	
+484	0	Gascorgne—	Gascoigne—	vlm	
+484	0	Pélerinage	Pèlerinage	vlm	
+484	0	11,	II,	vlm	
+484	0	”		vlm: dropped	
+484	0	^13	^12	vlm: note number	
+484	0	ts	^15 ts	vlm: note number added	
+484	0	^1	^17	vlm: note number	
+484	0	^None	^1	vlm: note number	
+485	0	11,	II,	vlm	
+485	0	XX XV,	XXXV,	vlm	
+485	0	“		vlm: dropped	
+485	0	11,	II,	vlm	
+485	0	Espana,	España,	vlm	
+485	0	111,	III,	vlm	
+485	0	eclestástica	eclesiástica	vlm	
+485	0	+. i	IV,	vlm	
+485	0	1,	I,	vlm	
+485	0	a.D.	A.D.	vlm	
+485	0	11,	II,	vlm	
+485	0	MI,	III,	vlm	
+485	0	5 *	534.	vlm	
+485	0	3	^3 3	vlm: note number added	
+485	0	4	^4 4	vlm: note number added	
+485	0	s	^5 s	vlm: note number added	
+485	0	^None	^6	vlm: note number	
+485	0	7?	^7 7?	vlm: note number added	
+485	0	^None	^8	vlm: note number	
+485	0	9	^9 9	vlm: note number added	
+485	0	15	^15 15	vlm: note number added	
+485	0	16	^16 16	vlm: note number added	
+485	0	^4	^17	vlm: note number	
+485	0	^None	^18	vlm: note number	
 486	20	lxv.	Ixv.	majority	eng:Ixv. ia:Ixv.
-486	0	p.7.	p. 7.	run together	
-487	0	*		stray mark	
+486	0	p.7.	p. 7.	vlm	
+486	0	Codexde	Codex de	vlm	
+486	0	1	I	vlm	
+486	0	‘La	La	vlm	
+486	0	8	§	vlm	
+486	0	xh.	xli.	vlm	
+486	0	Blancafior,	Blancaflor,	vlm	
+486	0	Ixiv,	lxiv,	vlm: kept, the OCR readings agree	
+486	0	Ixv.	lxv.	vlm: kept, the OCR readings agree	
+486	0	xivi,	xlvi,	vlm	
+486	0	‘Garner.	Garner.	vlm	
+486	0	chap.	chap. cx.	vlm: added	
+486	0	o	of	vlm	
+486	0	go.	90.	vlm	
+486	0	Moyen-A ge.	Moyen-Age.	vlm	
+486	0	G,	G.	vlm	
+486	0	Etudes	Études	vlm	
+486	0	Vote	Voie	vlm	
+486	0	^None	^20	vlm: note number	
+486	0	^432	^22	vlm: note number	
+486	0	^3	^23	vlm: note number	
+486	0	^34	^24	vlm: note number	
+486	0	^2	^27	vlm: note number	
+486	0	^None	^29	vlm: note number	
+486	0	se	^30 se	vlm: note number added	
+486	0	^33	^32	vlm: note number	
+486	0	33	^33 33	vlm: note number added	
+486	0	34	^34 34	vlm: note number added	
+486	0	La	^1 La	vlm: note number added	
+487	0	111,	III,	vlm	
+487	0	“La	La	vlm	
+487	0	ia.	fol.	vlm	
+487	0	stástica—Y epes,	siástica—Yepes,	vlm	
+487	0	antiguedades	antigüedades	vlm	
+487	0	Li	Reina	vlm	
+487	0	*		vlm: dropped	
+487	0	3A.	A.	vlm	
+487	0	^None	^1	vlm: note number	
+488	0	cst.,	cit.,	vlm	
+488	0	1,	I,	vlm	
+488	0	cif.,	cit.,	vlm	
+488	0	.		vlm: dropped	
+488	0	stella,	Estella,	vlm	
+488	0	TI,	III,	vlm	
+488	0	IT,	II,	vlm	
+488	0	111,	III,	vlm	
+488	0	+		vlm: dropped	
+488	0	L’ 4 Architecture Réligieuse	L’Architecture Religieuse	vlm	
+488	0	1,	I,	vlm	
+488	0	^None	^2	vlm: note number	
+488	0	3	^3 3	vlm: note number added	
+488	0		^4 	vlm: note number added	
+488	0	s	^5 s	vlm: note number added	
+488	0	^None	^1	vlm: note number	
+488	0	^3	^2	vlm: note number	
+488	0	3	^3 3	vlm: note number added	
+488	0	1	^4 1	vlm: note number added	
+488	0	s	^5 s	vlm: note number added	
+488	0	7	^7 7	vlm: note number added	
+488	0	^None	^1	vlm: note number	
+488	0	^3	^2	vlm: note number	
+488	0	3	^3 3	vlm: note number added	
+489	0	95,	S.	vlm	
+489	0	de	I,	vlm	
+489	0	a,	i,	vlm	
+489	0	antiguedades,	antigüedades,	vlm	
+489	0	“español	español	vlm	
+489	0	1,	I,	vlm	
+489	0	i,	I,	vlm	
+489	0	a	à	vlm	
+489	0	Técole	l’école	vlm	
+489	0	4 Legons	Leçons	vlm	
+489	0	593-	I,	vlm	
+489	0	3	593.	vlm	
+489	0	geogrdfico-historico,	geográfico-histórico,	vlm: kept, the OCR readings agree	
+489	0	seqq.	seqq. .	vlm: added	
+489	0	segg.—Bertaux,	seqq.—Bertaux,	vlm	
+489	0	V Art,	l’Art,	vlm	
+489	0	Histotre	Histoire	vlm	
+489	0	antigiiedades—Lam-	antigüedades—Lam-	vlm	
+489	0	arquiuectura— Madrazo,	arquitectura—Madrazo,	vlm	
+489	0	^None	^2	vlm: note number	
+489	0	593.	^3 593.	vlm: note number added	
+489	0	Leçons	^4 Leçons	vlm: note number added	
+489	0	577-579.	^5 577-579.	vlm: note number added	
+489	0	7	^7 7	vlm: note number added	
+489	0	S.	^9 S.	vlm: note number added	
 490	6	Histotre	Histoire	unknown->known	eng:Histoire ia:Histoire
+490	0	TI—Alvarado,	II—Alvarado,	vlm	
+490	0	Guia	Guía	vlm	
+490	0	saq.	sqq.	vlm	
+490	0	Congrés	Congrès	vlm	
+490	0	iti,	iii,	vlm	
+490	0	á	à	vlm	
+490	0	4	à	vlm	
+490	0	Pelerins:—	Pèlerins:—	vlm	
+490	0	1,	I,	vlm	
+490	0	l’ Art, 11,	l’Art, II,	vlm	
+490	0	1,	I,	vlm	
+490	0	3	^3 3	vlm: note number added	
+490	0	4	^4 4	vlm: note number added	
+490	0	s	^5 s	vlm: note number added	
+490	0	7	^7 7	vlm: note number added	
+490	0	^None	^8	vlm: note number	
+490	0	9	^9 9	vlm: note number added	
+490	0	12	^12 12	vlm: note number added	
 490	0	|		stray mark	
-490	0	l’ Art,	l’Art,	apostrophe	
+491	0	111,	III,	vlm	
+491	0	11	II	vlm	
+491	0	1	I	vlm: kept, the OCR readings agree	
+491	0	ris.	Arts.	vlm	
+491	0	Beheq	lished	vlm	
+491	0	cit,	cit.,	vlm	
+491	0	11,	II,	vlm	
+491	0	7	T. S.).	vlm	
+491	0	A Ge	Cf.	vlm	
+491	0	PArt,	l’Art,	vlm: kept, the OCR readings agree	
+491	0	11,	II,	vlm	
+491	0	cil.,	cit.,	vlm	
+491	0	11,	II,	vlm	
+491	0	C.	c.	vlm	
+491	0	“Annales,	Annales,	vlm	
+491	0	‘		vlm: dropped	
+491	0	V A Art, 11,	l’Art, II,	vlm	
+491	0		^1 	vlm: note number added	
+491	0	^3	^2	vlm: note number	
+491	0	3	^3 3	vlm: note number added	
+491	0	4	^4 4	vlm: note number added	
+491	0	^None		vlm: note number dropped	
+491	0	s	^5 s	vlm: note number added	
+491	0	T. S.).	^7 T. S.).	vlm: note number added	
+491	0	9	^9 9	vlm: note number added	
 491	0	11,pp.337-8.	11, pp. 337-8.	run together	
 492	17	73-77.	73-77-	punct	eng:73-77- ia:73-77-
-492	0	*		stray mark	
+492	0	!		vlm: dropped	
+492	0	i,	II,	vlm	
+492	0	1,	I,	vlm	
+492	0	11,	II,	vlm	
+492	0	1,	I,	vlm	
+492	0	*		vlm: dropped	
+492	0	1,	II,	vlm	
+492	0	1t	It	vlm	
+492	0	Navarra— Altamira,	Navarra—Altamira,	vlm	
+492	0	antigtiedades	antigüedades	vlm	
+492	0	I—Yangúas,	I—Yangüas,	vlm	
+492	0	^None	^1	vlm: note number	
+492	0	^3	^2	vlm: note number	
+492	0	^None	^1	vlm: note number	
+492	0	^3	^2	vlm: note number	
+492	0	3	^3 3	vlm: note number added	
+492	0		^4 	vlm: note number added	
+492	0	s	^5 s	vlm: note number added	
+492	0	6	^6 6	vlm: note number added	
+492	0	1	^7 1	vlm: note number added	
+492	0		^1 	vlm: note number added	
+493	0	Tturralde	Iturralde	vlm	
+493	0	artísticas —Venturi,	artísticas—Venturi,	vlm	
+493	0	mondsticas,	monásticas,	vlm: kept, the OCR readings agree	
+493	0	111	III	vlm	
+493	0	T welfth	Twelfth	vlm	
+493	0	?		vlm: dropped	
+493	0	Cr.	Cf.	vlm	
+493	0	“La	La	vlm	
+493	0	puente,	Fuente,	vlm	
+493	0	3 of	Cf.	vlm	
+493	0	Martinez,	Martínez,	vlm	
+493	0	^3	^2	vlm: note number	
+493	0	Cf.	^3 Cf.	vlm: note number added	
+493	0	La	^4 La	vlm: note number added	
+493	0	s	^5 s	vlm: note number added	
+493	0	^None	^6	vlm: note number	
+493	0		^7 	vlm: note number added	
+493	0	9	^9 9	vlm: note number added	
+493	0	^None	^1	vlm: note number	
 494	2	Church	church	punct	eng:church ia:church
 494	0	1b.,	16.,	figures	
+494	0	o	España,	vlm	
+494	0	p.	p. 297.	vlm: added	
+494	0	ctt.,	cit.,	vlm	
+494	0	dell’ Arte, 111,	dell’Arte, III,	vlm	
+494	0	ú	á	vlm	
+494	0	ctl.,	cit.,	vlm	
+494	0	16.,	ib.,	vlm	
+494	0	artisticas.	artísticas.	vlm	
+494	0	125	125.	vlm	
+494	0	antiguedades	antigüedades	vlm	
+494	0	L’ Architecture	L’Architecture	vlm	
+494	0	mondsticas,	monásticas,	vlm: kept, the OCR readings agree	
+495	0	‘		vlm: dropped	
+495	0	arquitectura —Garrán,	arquitectura—Garrán,	vlm	
+495	0	r rance,	France,	vlm	
+495	0	cit.	cit.,	vlm	
+495	0	128-—	128-	vlm	
+495	0	sqq-	sqq.	vlm	
+495	0	adrazo	Madrazo	vlm	
+495	0	75	447,	vlm	
+495	0	$		vlm: dropped	
+495	0	3“ Thou	“Thou	vlm	
+495	0	cil.	cit.,	vlm	
+495	0	111,	III,	vlm	
+495	0	1,	I,	vlm	
+495	0	^18	^15	vlm: note number	
+495	0	^4	^1	vlm: note number	
+495	0	2	^2 2	vlm: note number added	
+495	0	“Thou	^3 “Thou	vlm: note number added	
+495	0	4	^4 4	vlm: note number added	
+495	0		^5 	vlm: note number added	
+495	0	^None	^6	vlm: note number	
+495	0	7	^7 7	vlm: note number added	
+495	0		^1 	vlm: note number added	
 496	22	ctt.,	cit.,	rare->common	eng:cit., ia:cit.,
 496	0	i1,	11,	figures	
-496	0	*		stray mark	
+496	0	noris	nor is	vlm	
+496	0	*The	The	vlm	
+496	0	11,	ii,	vlm	
+496	0	1,	I,	vlm	
+496	0	111,	III,	vlm	
+496	0	?		vlm: dropped	
+496	0	111,	III,	vlm	
+496	0	*Govantes,	Govantes,	vlm	
+496	0	‘		vlm: dropped	
+496	0	1,	I,	vlm	
+496	0	*		vlm: dropped	
+496	0	111,	III,	vlm	
+496	0	1,	I,	vlm	
+496	0	1,	i,	vlm	
+496	0	Y.	v.	vlm	
+496	0	geogrdfico-histérico	geográfico-histórico	vlm	
+496	0	^3	^2	vlm: note number	
+496	0	a	^3 a	vlm: note number added	
+496	0		^4 	vlm: note number added	
+496	0	5	^5 5	vlm: note number added	
+496	0		^1 	vlm: note number added	
+496	0	^3	^2	vlm: note number	
+496	0	3	^3 3	vlm: note number added	
+496	0	Govantes,	^4 Govantes,	vlm: note number added	
+496	0	s	^5 s	vlm: note number added	
+496	0	^None	^6	vlm: note number	
+496	0		^7 	vlm: note number added	
+496	0	Madrazo,	^9 Madrazo,	vlm: note number added	
+496	0	^None	^1	vlm: note number	
+496	0	^3	^2	vlm: note number	
+496	0	3	^3 3	vlm: note number added	
+496	0	The	^4 The	vlm: note number added	
 497	21	*Cahier	4 Cahier	majority	eng:4 Cahier ia:4 Cahier
 497	0	I1.,	11.,	figures	
+497	0	I11—Govantes,	III—Govantes,	vlm	
+497	0	cil.,	cit.,	vlm	
+497	0	Thisarchitect’s	This architect’s	vlm	
+497	0	11.,	II.,	vlm	
+497	0	4 Cahier	Cahier	vlm	
+497	0	‘		vlm: dropped	
+497	0	T.S.,	T. S.,	vlm	
+497	0		^1 	vlm: note number added	
+497	0	^3	^2	vlm: note number	
+497	0	3].	^3 3].	vlm: note number added	
+497	0	Cahier	^4 Cahier	vlm: note number added	
+497	0	$	^5 $	vlm: note number added	
 497	0	Iv,	IV,	roman numeral	
-497	0	$	§	symbol	
 498	0	4So	450	figures	
-499	0	XXvII.	XXVII.	roman numeral	
+498	0	cit,	cit.,	vlm	
+498	0	11,	II,	vlm	
+498	0	Dp.	pp.	vlm	
+498	0	Martinez	Martínez	vlm	
+498	0	M onsó,	Monsó,	vlm	
+498	0	“Diccionario	Diccionario	vlm	
+498	0	1,	I,	vlm	
+498	0	ks artínez, S .	Alonso Martínez, S.	vlm	
+498	0	&	cit.,	vlm	
+498	0	mplrez,	Lampérez,	vlm	
+498	0	450	So	vlm	
+498	0	sanciorum,	sanctorum,	vlm	
+498	0	3 Ribadensyra)	Ribadeneyra,	vlm	
+498	0	111,	III,	vlm	
+498	0	t	^1 t	vlm: note number added	
+498	0	Ribadeneyra,	^3 Ribadeneyra,	vlm: note number added	
+498	0	So	^4 So	vlm: note number added	
+498	0	5	^5 5	vlm: note number added	
+498	0	7	^7 7	vlm: note number added	
+498	0	9	^9 9	vlm: note number added	
+498	0	^13	^11	vlm: note number	
+498	0	^13	^12	vlm: note number	
+498	0	13	^13 13	vlm: note number added	
+498	0	15	^15 15	vlm: note number added	
+498	0	7	^17 7	vlm: note number added	
+498	0	15	^18 15	vlm: note number added	
+498	0	19	^19 19	vlm: note number added	
+498	0	^None	^21	vlm: note number	
+499	0	37-	37.	vlm	
+499	0	Garcia	García	vlm	
+499	0	11,	II,	vlm	
+499	0	p	p.	vlm	
+499	0	?Id.,	Id.,	vlm	
+499	0	1,	I,	vlm	
+499	0	o. hf Espafia	España	vlm	
+499	0	.	p.	vlm	
+499	0	3 Lampéres,	Lampérez,	vlm	
+499	0	1,	I,	vlm	
+499	0	!		vlm: dropped	
+499	0	XXvII.	XXVII.	vlm	
+499	0	I’Art,	l’Art,	vlm: kept, the OCR readings agree	
+499	0	M,	M.	vlm	
+499	0	^3	^23	vlm: note number	
+499	0	^None	^25	vlm: note number	
+499	0	^3	^27	vlm: note number	
+499	0		^1 	vlm: note number added	
+499	0	^4	^2	vlm: note number	
+499	0	Lampérez,	^3 Lampérez,	vlm: note number added	
+499	0	España	^4 España	vlm: note number added	
+499	0	s	^5 s	vlm: note number added	
+499	0	Id.,	^7 Id.,	vlm: note number added	

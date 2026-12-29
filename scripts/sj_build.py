@@ -666,13 +666,15 @@ def build(vol):
                     t['t'] = clean_token(t['t'])
         # --- the vision-language models' readings, where they agree against the OCR;
         # not on the contents and lists of illustrations (leader dots and page
-        # numbers, which the models misread) nor on pages with hand corrections
-        # (config/corrections.txt was written against the OCR's text)
-        if not is_list_page(pm['lines']) and (vol, pm['scan']) not in corrected_pages():
+        # numbers, which the models misread; config/corrections.txt mends those,
+        # and volumes.json names them: 'lists')
+        if not is_list_page(pm['lines']) and pm['scan'] not in LISTS.get(vol, []):
             for old, new, why in sj_vlmmerge.merge_region(pm['lines'], vlm_readings(vol, pm['scan'], 'main')):
                 votes_log.append((pm['scan'], 0, old, new, why, ''))
         for old, new, why in sj_tidy.tidy_page(pm['lines'], LEXC, WORDS):
             votes_log.append((pm['scan'], 0, old, new, why, ''))
+        for old, new, why in sj_tidy.tidy_page(pm.get('side_lines', []), LEXC, WORDS, side=True):
+            votes_log.append((pm['scan'], 0, old, new, why + ' (side note)', ''))
         merge_same_baseline(pm, body_xh)
         classify_lines(pm, body_xh)
         bases = [l['base'] for l in pm['lines']]
@@ -835,7 +837,7 @@ def build(vol):
                 pm["lines"] = [l for l in pm["lines"] if not fig[1] - 30 <= l["base"] <= fig[3] + 10]
             g['lines'] = []
             # no table columns on contents pages: their leaders are set by sj_typeset
-            listing = is_list_page(pm['lines']) or (vol, pm['scan']) in corrected_pages()
+            listing = is_list_page(pm['lines']) or pm['scan'] in LISTS.get(vol, [])
             for l in pm['lines']:
                 if not listing:
                     mark_tabs(l)
@@ -909,18 +911,6 @@ def build(vol):
 VLM_MODELS = ('qwen3.6:35b', 'gemma4:12b')
 
 
-def corrected_pages():
-    """{(vol, scan)} of the pages config/corrections.txt corrects."""
-    path = os.path.join(CONF, 'corrections.txt')
-    out = set()
-    if os.path.exists(path):
-        for raw in open(path, encoding='utf-8'):
-            m = re.match(r'(v\d)\s+(\d+)\s*\|', raw)
-            if m:
-                out.add((m.group(1), int(m.group(2))))
-    return out
-
-
 def is_list_page(lines):
     """A contents page or list of illustrations: three lines or more with leader
     dots (". . .", which OCR also reads as commas and colons) and a page number."""
@@ -935,6 +925,8 @@ def is_list_page(lines):
 def vlm_readings(vol, scan, region):
     """{model: text} of the models that have read this region (sj_vlm.py)."""
     out = {}
+    if os.environ.get('SJ_NO_VLM'):            # for comparisons: the OCR alone
+        return out
     for m in VLM_MODELS:
         p = os.path.join(WORK, vol, 'vlm-' + m.replace(':', '_'), f'page-{scan:04d}.{region}.txt')
         if os.path.exists(p):
@@ -958,6 +950,8 @@ LEXC = word_counts()
 WORDS = set(w.strip().lower() for w in open('/usr/share/dict/words')) if os.path.exists('/usr/share/dict/words') else set()
 FEET = {v: json.load(open(os.path.join(WORK, v, 'feet.json')))
         for v in ('v1', 'v2', 'v3') if os.path.exists(os.path.join(WORK, v, 'feet.json'))}
+LISTS = {v: c.get('lists', []) for v, c in json.load(open(os.path.join(CONF, 'volumes.json'))).items()
+         if not v.startswith('_')}
 FIGURES = {v: c.get('figures', {}) for v, c in json.load(open(os.path.join(CONF, 'volumes.json'))).items()
            if not v.startswith('_')}
 CHAPTERS = {v: {f: label for f, label in c.get('chapters', [])}

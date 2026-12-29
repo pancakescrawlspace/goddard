@@ -37,19 +37,20 @@ def typographic(w):
 
 def model_words(text):
     """Words of a model's text, and its note numbers: [(word, sup_after)], where
-    a number standing alone goes with the word after it as ('', N)."""
+    a number standing alone goes with the word after it as ('', N), and as
+    ('^', N) when it stands at the start of a line (a note's number)."""
     out = []
     for line in text.splitlines():
-        for w in line.replace('**', '').replace('__', '').split():
-            w = w.strip('*')
-            if w.startswith('_') or w.endswith('_'):
-                w = w.strip('_')
+        for k, w in enumerate(line.split()):
+            # Markdown emphasis (*italic*, **bold**, _italic_), also before a stop
+            # ("*Vision*,"): the book prints neither asterisks nor underscores
+            w = w.replace('*', '').replace('_', '')
             w = re.sub(r'[⁰¹²³⁴⁵⁶⁷⁸⁹]+', lambda m: '^' + m.group(0).translate(SUPDIGITS), w)
             w = re.sub(r'<sup>(\d+)</sup>', r'^\1', w)
             sups = re.findall(r'\^(\d+)', w)
             base = re.sub(r'\^\d+', '', w)
             if not base and sups:
-                out.append(('', int(sups[0])))
+                out.append(('^' if k == 0 else '', int(sups[0])))
             elif base:
                 out.append((base, int(sups[-1]) if sups else None))
     return out
@@ -70,6 +71,39 @@ def keep(t, w):
     return all(letters(a) == letters(t['t']) for a in alts)
 
 
+def word_at(lines, p):
+    """(line index, token index) of our word p (counted from 0), or None."""
+    k = 0
+    for li, l in enumerate(lines):
+        for q, u in enumerate(l['toks']):
+            if 't' in u:
+                if k == p:
+                    return li, q
+                k += 1
+    return None
+
+
+def insert_sup(lines, p, val, at_start):
+    """Put a note number before our word p: at the start of its line when word p
+    starts a line and the models have the number at a line's start (a note's
+    number), else after word p-1. Returns the word it goes with."""
+    w = word_at(lines, p)
+    if w is None:
+        return None
+    li, q = w
+    sup = {'sup': 1, 'bbox': lines[li]['toks'][q]['bbox'], 'read': True, 'val': val, 'vc': 1.0, 'vlm': True}
+    first = all('t' not in u for u in lines[li]['toks'][:q])
+    if (first and at_start) or p == 0:
+        lines[li]['toks'].insert(q, sup)
+        return lines[li]['toks'][q + 1]['t']
+    # the OCR may have read the raised number as a word of its own: "Uruñuela. 6"
+    if lines[li]['toks'][q]['t'].strip('.,;:') == str(val) and not first:
+        lines[li]['toks'][q]['t'] = ''
+    li, q = word_at(lines, p - 1)
+    lines[li]['toks'].insert(q + 1, dict(sup, bbox=lines[li]['toks'][q]['bbox']))
+    return lines[li]['toks'][q]['t']
+
+
 def merge_region(lines, readings):
     log = []
     ours = [(li, ti) for li, l in enumerate(lines) for ti, t in enumerate(l['toks']) if 't' in t]
@@ -87,10 +121,11 @@ def merge_region(lines, readings):
                 our_sups.setdefault(k if t is not l['toks'][0] else k, t)
     # note: a sup after word k-1 and a sup before word k are the same place
     changes, sups = [], []
+    starts = set()          # places where a model has a number at the start of a line
     for model, text in readings.items():
         mw = model_words(text)
-        words = [w for w, _ in mw if w]
-        idx = [j for j, (w, _) in enumerate(mw) if w]          # mw index of each word
+        words = [w for w, _ in mw if w not in ('', '^')]
+        idx = [j for j, (w, _) in enumerate(mw) if w not in ('', '^')]   # mw index of each word
         b = [norm(w) for w in words]
         sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
         ch = {}
@@ -111,13 +146,15 @@ def merge_region(lines, readings):
         for n, (w, s) in enumerate(mw):
             if s is None:
                 continue
-            if w == '':                                         # before the next word
-                nxt = next((q for q in range(n + 1, len(mw)) if mw[q][0]), None)
+            if w in ('', '^'):                                  # before the next word
+                nxt = next((q for q in range(n + 1, len(mw)) if mw[q][0] not in ('', '^')), None)
                 if nxt is None:
                     continue
                 j = idx.index(nxt)
                 if j in place:
                     sp[place[j]] = s
+                    if w == '^':
+                        starts.add(place[j])
             else:
                 j = idx.index(n)
                 if j in place:
@@ -176,9 +213,8 @@ def merge_region(lines, readings):
         lines[li]['toks'][ti]['t'] = new
         for li2, ti2 in ours[i1 + 1:i2]:
             lines[li2]['toks'][ti2]['t'] = ''
-    for l in lines:
-        l['toks'] = [t for t in l['toks'] if 't' not in t or t['t'] != '']
-    # --- note numbers
+    # --- note numbers (the places count our words as they were: emptied words
+    # are removed only at the end)
     if n_models >= 1:
         places = set().union(*[set(s) for s in sups]) | set(our_sups)
         for p in sorted(places):
@@ -189,24 +225,16 @@ def merge_region(lines, readings):
                     if t.get('val') != vals[0]:
                         log.append((f"^{t.get('val')}", f'^{vals[0]}', 'vlm: note number'))
                     t['val'], t['vc'] = vals[0], 1.0
-                elif n_models >= 2 and p > 0:
-                    # a number the OCR missed: after word p-1
-                    k = 0
-                    for l in lines:
-                        for q, u in enumerate(l['toks']):
-                            if 't' in u:
-                                k += 1
-                                if k == p:
-                                    l['toks'].insert(q + 1, {'sup': 1, 'bbox': u['bbox'], 'read': True,
-                                                             'val': vals[0], 'vc': 1.0, 'vlm': True})
-                                    log.append((u['t'], f'{u["t"]}^{vals[0]}', 'vlm: note number added'))
-                                    break
-                        else:
-                            continue
-                        break
+                elif n_models >= 2 and (p > 0 or p in starts):
+                    u = insert_sup(lines, p, vals[0], p in starts)
+                    if u is not None:
+                        log.append((u, f'^{vals[0]} {u}' if p in starts else f'{u}^{vals[0]}',
+                                    'vlm: note number added'))
             elif t is not None and n_models >= 2 and all(v is None for v in vals):
                 t['drop'] = True
                 log.append((f"^{t.get('val')}", '', 'vlm: note number dropped'))
             elif t is not None and n_models == 1 and vals[0] is not None and t.get('vc', 0) < 0.75:
                 t['val'], t['vc'] = vals[0], 0.75
+    for l in lines:
+        l['toks'] = [t for t in l['toks'] if 't' not in t or t['t'] != '']
     return log

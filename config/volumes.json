@@ -1,6 +1,7 @@
 {
- "_comment": "Per volume. pages: the scan pages typeset, in order ('blank': an empty page; 'a-b': a range); special: pages set by hand in sj-style.typ instead of from the OCR; images: pictures cut from the scans for them [scan, box in pixels]; plates: per plate page the caption as printed (lines; _italics_; a line starting with '<' is set small, flush with the picture's left edge; a tab separates a key's number from its text), rot: the caption runs up the right side (sideways plates), box: the picture, where the automatic crop is wrong; the frontispiece's caption is printed on its tissue guard, which is left out; chapters: [folio where a chapter begins, its book and number as the notes head it], from the contents: note numbering starts again at each, and the references are checked against the notes. The photogravures carry their captions on their tissue guards too; these are set under the plates as well.",
+ "_comment": "Per volume. pages: the scan pages typeset, in order ('blank': an empty page; 'a-b': a range); special: pages set by hand in sj-style.typ instead of from the OCR; images: pictures cut from the scans for them [scan, box in pixels]; plates: per plate page the caption as printed (lines; _italics_; a line starting with '<' is set small, flush with the picture's left edge; a tab separates a key's number from its text), rot: the caption runs up the right side (sideways plates), box: the picture, where the automatic crop is wrong; the frontispiece's caption is printed on its tissue guard, which is left out; chapters: [folio where a chapter begins, its book and number as the notes head it], from the contents: note numbering starts again at each, and the references are checked against the notes. The photogravures carry their captions on their tissue guards too; these are set under the plates as well. lists: the contents and lists of illustrations (no model readings, no table columns there; corrections.txt mends them). figures: a picture inside a text page [box in pixels].",
  "v1": {
+  "lists": [25, 26, 27, 28],
   "pages": ["blank", 2, 3, 4, 7, 8, 9, 10, "13-499"],
   "figures": {"441": [163, 692, 1072, 1816]},
   "special": {
@@ -101,6 +102,7 @@
   ]
  },
  "v2": {
+  "lists": [15, 16, 17, 18],
   "pages": ["blank", 2, 3, 4, 7, 8, 9, 10, "13-544"],
   "blank": [382],
   "special": {
@@ -197,6 +199,7 @@
   ]
  },
  "v3": {
+  "lists": [15, 16, 17, 18, 19, 20],
   "pages": ["blank", 2, 3, 4, 7, 8, 9, 10, "13-738"],
   "special": {
    "2": "endpaper-left",

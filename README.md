@@ -17,7 +17,7 @@ notes, endnotes, the plates with their captions, and the index in two columns.
 | `out/wayofsaintjames-vN.ocr.txt` | the text, page by page (format below) |
 | `out/img/` | plates, pictures and front-matter engravings cut from the scans |
 | `out/vN.votes.tsv` | every word the other readings changed, and why |
-| `config/volumes.json` | per volume: page order, special pages, plates and their captions, pictures in text pages, chapter starts |
+| `config/volumes.json` | per volume: page order, special pages, plates and their captions, pictures in text pages, contents pages, chapter starts |
 | `config/overrides.json` | page-layout corrections where the analysis went wrong |
 | `config/corrections.txt` | hand corrections of the text (`VOL SCAN \| wrong \| right`) |
 | `scripts/` | the pipeline (below) |
@@ -68,14 +68,18 @@ script's head says how) and can be stopped and resumed.
 5. `scripts/vlm.sh`: a second opinion. Two vision-language models in Ollama
    (`qwen3.6:35b`, then `gemma4:12b`) read every text column and index column
    (`sj_vlm.py`; readings in `work/VOL/vlm-MODEL/`). About 3 s a column for
-   Qwen.
+   Qwen, 5-8 s for Gemma; some 5 hours in all. Ollama's MLX runner grows from
+   page to page (it keeps every request's state for reuse, which never comes
+   here), so `sj_vlm.py` reloads the model when it has grown by a third.
 6. `scripts/build.sh`: `sj_build.py` decides each word from the readings
    (eng+spa, eng, the Archive's own text layer, the second copy of volume III),
    then takes the models' readings where both models agree (`sj_vlmmerge.py`:
    words, accents, note numbers; a word that all the OCR readings agree on is
-   kept), then mends the usual OCR slips (`sj_tidy.py`: £ for g, d for à, ii for
-   ñ, 1s for is, stray marks, run-together words); every change is in
-   `out/vN.votes.tsv`. It also numbers the note references and finds folios,
+   kept; not on the contents pages), then mends the usual OCR slips
+   (`sj_tidy.py`, also in the side notes: £ for g, d for à, ii for ñ, 1s for is,
+   * for a note number or a quotation mark, stray marks, run-together words);
+   every change is in `out/vN.votes.tsv`. `SJ_NO_VLM=1` builds from the OCR
+   alone, for comparison. It also numbers the note references and finds folios,
    running heads, sizes and alignment of lines. `sj_plates.py` cuts the plates,
    `sj_typeset.py` writes the Typst source and the PDF. About a minute for all
    three volumes.
@@ -90,7 +94,12 @@ script's head says how) and can be stopped and resumed.
   at some sections. The numbers set are the printed ones as read, with unread or
   misread ones filled in from the sequence; `work/VOL/notes-report.txt` lists,
   per chapter, how many references and notes were found and which readings were
-  changed. Where the counts differ, some numbers are likely wrong.
+  changed. Where the counts differ, some numbers are likely wrong. The models'
+  readings close part of the gap (and find more numbers on both sides), not
+  all of it.
+- The itineraries and the Pilgrims' Guide in the appendix of volume III
+  (pp. 577-617), tables with dot leaders in small type, are the weakest pages:
+  the OCR is poor there and the models often looped on them.
 - One picture stands in a text page (volume I, p. 405, the Door of the Holy
   Sepulchre); its place is given in `config/volumes.json` (`figures`).
 - The frontispieces and photogravures carry their captions on tissue guards;
